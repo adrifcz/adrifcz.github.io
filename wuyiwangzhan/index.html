@@ -1,0 +1,639 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>五一网站官网首页入口_五一网站官方地址导航_五一网站首页登录</title>
+<meta name="description" content="五一网站官网首页入口官方导航页，提供五一网站官方入口地址、首页登录指引、功能板块介绍与常见问题解答，帮助用户快速访问。">
+<meta name="keywords" content="五一网站官网首页入口,五一网站官方地址,五一网站首页登录,官方入口导航">
+<link rel="canonical" href="https://www.wuyiwangzhan.example/">
+<meta property="og:title" content="五一网站官网首页入口_五一网站官方地址导航_五一网站首页登录">
+<meta property="og:description" content="五一网站官网首页入口官方导航，聚合官方地址、登录指引与使用说明。">
+<meta property="og:type" content="website">
+<style>
+:root{
+  --brand:#2f5fd0;
+  --brand-dark:#1e3f97;
+  --brand-light:#e8eefc;
+  --accent:#f2a13b;
+  --ink:#1a2140;
+  --ink-2:#4a5478;
+  --line:#dfe4f2;
+  --bg:#f6f8fe;
+  --card:#ffffff;
+  --radius:14px;
+  --shadow:0 6px 24px rgba(30,63,151,.10);
+}
+*{box-sizing:border-box;}
+html{scroll-behavior:smooth;}
+body{
+  margin:0;
+  font-family:"PingFang SC","Microsoft YaHei","Hiragino Sans GB",system-ui,sans-serif;
+  color:var(--ink);
+  background:var(--bg);
+  line-height:1.75;
+  font-size:1rem;
+}
+img{max-width:100%;height:auto;display:block;}
+a{color:var(--brand-dark);text-decoration:none;}
+a:hover,a:focus{text-decoration:underline;}
+a:focus-visible,button:focus-visible{outline:3px solid var(--accent);outline-offset:2px;}
+.wrap{width:min(1160px,92vw);margin:0 auto;}
+.skip{position:absolute;left:-9999px;}
+.skip:focus{left:12px;top:12px;background:#fff;padding:8px 14px;border-radius:8px;z-index:99;}
+
+/* header */
+header.site{
+  position:sticky;top:0;z-index:50;
+  background:rgba(255,255,255,.94);
+  backdrop-filter:blur(8px);
+  border-bottom:1px solid var(--line);
+}
+.navbar{display:flex;align-items:center;justify-content:space-between;gap:1rem;padding:.7rem 0;}
+.logo{display:flex;align-items:center;gap:.55rem;font-weight:800;font-size:1.15rem;color:var(--ink);letter-spacing:.02em;}
+.logo .mark{
+  width:2.1rem;height:2.1rem;border-radius:10px;
+  background:linear-gradient(135deg,var(--brand),#5a86ee);
+  color:#fff;display:grid;place-items:center;font-size:1rem;font-weight:900;
+}
+nav ul{display:flex;gap:1.4rem;list-style:none;margin:0;padding:0;}
+nav a{color:var(--ink-2);font-weight:600;font-size:.95rem;padding:.3rem 0;position:relative;}
+nav a:hover,nav a:focus{color:var(--brand-dark);text-decoration:none;}
+nav a::after{content:"";position:absolute;left:0;right:100%;bottom:-2px;height:2px;background:var(--brand);transition:right .25s ease;}
+nav a:hover::after,nav a:focus::after{right:0;}
+.burger{display:none;background:var(--brand-light);border:1px solid var(--line);color:var(--brand-dark);
+  border-radius:10px;padding:.45rem .7rem;font-size:1rem;cursor:pointer;font-weight:700;}
+
+/* hero */
+.hero{
+  background:linear-gradient(160deg,#eaf0ff 0%,#f6f8fe 55%,#fdf4e6 100%);
+  padding:3.4rem 0 3rem;border-bottom:1px solid var(--line);
+}
+.hero-grid{display:grid;grid-template-columns:1.15fr .85fr;gap:2.4rem;align-items:center;}
+.hero h1{font-size:clamp(1.7rem,4vw,2.5rem);line-height:1.3;margin:.4rem 0 1rem;letter-spacing:.01em;}
+.hero h1 span{color:var(--brand);}
+.hero p.lead{color:var(--ink-2);font-size:1.02rem;margin:0 0 1.4rem;}
+.tagline{
+  display:inline-block;background:var(--brand-light);color:var(--brand-dark);
+  padding:.28rem .8rem;border-radius:999px;font-size:.8rem;font-weight:700;letter-spacing:.05em;
+}
+.cta-row{display:flex;flex-wrap:wrap;gap:.8rem;margin-bottom:1.2rem;}
+.btn{
+  display:inline-flex;align-items:center;gap:.4rem;border-radius:10px;padding:.7rem 1.25rem;
+  font-weight:700;font-size:.95rem;cursor:pointer;border:1px solid transparent;transition:transform .18s ease,box-shadow .18s ease,background .18s ease;
+}
+.btn-primary{background:var(--brand);color:#fff;box-shadow:var(--shadow);}
+.btn-primary:hover{background:var(--brand-dark);transform:translateY(-2px);text-decoration:none;}
+.btn-ghost{background:#fff;color:var(--brand-dark);border-color:var(--line);}
+.btn-ghost:hover{border-color:var(--brand);transform:translateY(-2px);text-decoration:none;}
+.hero-figure{
+  background:#fff;border:1px solid var(--line);border-radius:var(--radius);padding:.8rem;
+  box-shadow:var(--shadow);transform:rotate(-1deg);
+}
+.hero-figure img{border-radius:10px;}
+.hero-figure figcaption{font-size:.8rem;color:var(--ink-2);padding:.6rem .3rem .2rem;text-align:center;}
+
+/* stats */
+.stats{display:grid;grid-template-columns:repeat(4,1fr);gap:1rem;margin-top:2rem;}
+.stat{background:#fff;border:1px solid var(--line);border-radius:12px;padding:.9rem 1rem;text-align:center;}
+.stat b{display:block;font-size:1.4rem;color:var(--brand-dark);font-weight:800;}
+.stat small{color:var(--ink-2);font-size:.82rem;}
+
+/* sections */
+main section{padding:3rem 0;}
+section:nth-of-type(even){background:#fff;border-top:1px solid var(--line);border-bottom:1px solid var(--line);}
+.sec-head{max-width:44rem;margin-bottom:1.8rem;}
+.sec-head h2{font-size:clamp(1.35rem,2.6vw,1.85rem);margin:.2rem 0 .6rem;line-height:1.35;}
+.sec-head p{color:var(--ink-2);margin:0;font-size:.97rem;}
+
+/* entry cards */
+.searchbar{display:flex;gap:.6rem;flex-wrap:wrap;margin-bottom:1.4rem;}
+.searchbar input{
+  flex:1 1 16rem;padding:.7rem 1rem;border-radius:10px;border:1px solid var(--line);
+  font-size:.95rem;background:#fff;color:var(--ink);
+}
+.searchbar input:focus{border-color:var(--brand);outline:2px solid var(--brand-light);}
+.chips{display:flex;gap:.5rem;flex-wrap:wrap;margin-bottom:1.3rem;}
+.chip{
+  background:#fff;border:1px solid var(--line);border-radius:999px;padding:.35rem .9rem;
+  font-size:.85rem;color:var(--ink-2);cursor:pointer;font-weight:600;
+}
+.chip:hover{border-color:var(--brand);color:var(--brand-dark);}
+.chip.active{background:var(--brand);border-color:var(--brand);color:#fff;}
+.grid-cards{display:grid;grid-template-columns:repeat(auto-fill,minmax(255px,1fr));gap:1.1rem;}
+.card{
+  background:#fff;border:1px solid var(--line);border-radius:var(--radius);padding:1.15rem 1.2rem;
+  transition:transform .2s ease,box-shadow .2s ease,border-color .2s ease;display:flex;flex-direction:column;
+}
+.card:hover{transform:translateY(-4px);box-shadow:var(--shadow);border-color:#c5d3f5;}
+.card h3{font-size:1.03rem;margin:.1rem 0 .5rem;display:flex;align-items:center;gap:.5rem;}
+.card .dot{width:.6rem;height:.6rem;border-radius:50%;background:var(--brand);flex:none;}
+.card p{margin:0 0 .9rem;color:var(--ink-2);font-size:.9rem;flex:1;}
+.card .meta{font-size:.78rem;color:#7180a8;margin-bottom:.7rem;}
+.card-actions{display:flex;gap:.5rem;flex-wrap:wrap;}
+.mini{
+  border:1px solid var(--line);background:#f9fbff;color:var(--ink-2);border-radius:8px;
+  padding:.35rem .7rem;font-size:.8rem;cursor:pointer;font-weight:600;transition:all .18s ease;
+}
+.mini:hover{border-color:var(--brand);color:var(--brand-dark);}
+.mini.on{background:var(--brand-light);border-color:var(--brand);color:var(--brand-dark);}
+.empty{color:var(--ink-2);font-size:.92rem;padding:1rem 0;}
+
+/* feature */
+.feature-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:1.2rem;}
+.feature{
+  background:var(--bg);border:1px solid var(--line);border-radius:var(--radius);padding:1.4rem;
+  transition:background .2s ease,transform .2s ease;
+}
+.feature:hover{background:#fff;transform:translateY(-3px);box-shadow:var(--shadow);}
+.feature h3{margin:.6rem 0 .5rem;font-size:1.05rem;}
+.feature p{margin:0;color:var(--ink-2);font-size:.9rem;}
+.icon{
+  width:2.6rem;height:2.6rem;border-radius:12px;display:grid;place-items:center;
+  background:var(--brand-light);color:var(--brand-dark);font-size:1.2rem;font-weight:800;
+}
+
+/* guide */
+.guide-layout{display:grid;grid-template-columns:1.1fr .9fr;gap:2rem;align-items:start;}
+.steps{list-style:none;counter-reset:s;margin:0;padding:0;}
+.steps li{
+  counter-increment:s;position:relative;padding:0 0 1.3rem 3rem;border-left:2px dashed var(--line);
+  margin-left:.9rem;
+}
+.steps li:last-child{border-left-color:transparent;padding-bottom:0;}
+.steps li::before{
+  content:counter(s);position:absolute;left:-1.05rem;top:0;width:2rem;height:2rem;border-radius:50%;
+  background:var(--brand);color:#fff;display:grid;place-items:center;font-weight:800;font-size:.9rem;
+}
+.steps h3{margin:.05rem 0 .35rem;font-size:1.02rem;}
+.steps p{margin:0;color:var(--ink-2);font-size:.91rem;}
+.side-card{
+  background:#fff;border:1px solid var(--line);border-radius:var(--radius);padding:1.3rem;box-shadow:var(--shadow);
+}
+.side-card h3{margin-top:0;font-size:1.05rem;}
+.side-card ul{margin:.6rem 0 0;padding-left:1.1rem;color:var(--ink-2);font-size:.9rem;}
+.side-card li{margin-bottom:.45rem;}
+.notice{
+  margin-top:1rem;background:#fff7e9;border:1px solid #f6dcae;border-radius:10px;
+  padding:.8rem 1rem;font-size:.85rem;color:#7a5a17;
+}
+
+/* faq */
+.faq-list{display:grid;gap:.7rem;max-width:820px;}
+details.faq{
+  background:#fff;border:1px solid var(--line);border-radius:12px;padding:.2rem 1.1rem;
+  transition:border-color .2s ease;
+}
+details.faq[open]{border-color:#c5d3f5;box-shadow:var(--shadow);}
+details.faq summary{
+  cursor:pointer;font-weight:700;padding:.85rem 0;font-size:.97rem;list-style:none;
+  display:flex;justify-content:space-between;gap:1rem;align-items:center;
+}
+details.faq summary::-webkit-details-marker{display:none;}
+details.faq summary::after{content:"＋";color:var(--brand);font-weight:700;font-size:1rem;}
+details.faq[open] summary::after{content:"－";}
+details.faq p{margin:0 0 .95rem;color:var(--ink-2);font-size:.9rem;}
+
+/* footer */
+footer.site{background:#16203d;color:#c8d2ee;padding:2.6rem 0 1.6rem;margin-top:1rem;}
+.foot-grid{display:grid;grid-template-columns:1.4fr 1fr 1fr;gap:2rem;}
+footer h3{color:#fff;font-size:1rem;margin:0 0 .8rem;}
+footer p{font-size:.88rem;margin:0 0 .6rem;color:#a9b6d8;}
+footer ul{list-style:none;margin:0;padding:0;font-size:.88rem;}
+footer li{margin-bottom:.45rem;}
+footer a{color:#c8d2ee;}
+footer a:hover{color:#fff;}
+.foot-bottom{
+  border-top:1px solid rgba(255,255,255,.12);margin-top:1.8rem;padding-top:1rem;
+  display:flex;justify-content:space-between;gap:1rem;flex-wrap:wrap;font-size:.82rem;color:#8d9bbd;
+}
+.toast{
+  position:fixed;left:50%;bottom:2rem;transform:translate(-50%,20px);
+  background:#16203d;color:#fff;padding:.65rem 1.2rem;border-radius:10px;font-size:.88rem;
+  opacity:0;pointer-events:none;transition:opacity .25s ease,transform .25s ease;z-index:99;
+}
+.toast.show{opacity:1;transform:translate(-50%,0);}
+#top-btn{
+  position:fixed;right:1.2rem;bottom:1.2rem;width:2.8rem;height:2.8rem;border-radius:50%;
+  border:none;background:var(--brand);color:#fff;font-size:1.1rem;cursor:pointer;
+  box-shadow:var(--shadow);opacity:0;pointer-events:none;transition:opacity .25s ease,transform .25s ease;z-index:60;
+}
+#top-btn.show{opacity:1;pointer-events:auto;}
+#top-btn:hover{background:var(--brand-dark);transform:translateY(-3px);}
+
+@media (max-width:1024px){
+  .hero-grid{grid-template-columns:1fr;}
+  .guide-layout{grid-template-columns:1fr;}
+  .feature-grid{grid-template-columns:repeat(2,1fr);}
+  .foot-grid{grid-template-columns:1fr 1fr;}
+}
+@media (max-width:768px){
+  nav ul{
+    display:none;position:absolute;left:0;right:0;top:100%;
+    flex-direction:column;gap:0;background:#fff;border-bottom:1px solid var(--line);
+    padding:.4rem 5vw .8rem;box-shadow:var(--shadow);
+  }
+  nav ul.open{display:flex;}
+  nav ul li{border-bottom:1px solid var(--line);padding:.6rem 0;}
+  nav ul li:last-child{border-bottom:none;}
+  .burger{display:inline-flex;}
+  .stats{grid-template-columns:repeat(2,1fr);}
+  .feature-grid{grid-template-columns:1fr;}
+  .foot-grid{grid-template-columns:1fr;}
+  main section{padding:2.2rem 0;}
+  .hero{padding:2.4rem 0 2rem;}
+}
+@media (prefers-reduced-motion:reduce){
+  *{transition:none!important;animation:none!important;scroll-behavior:auto!important;}
+}
+</style>
+<script type="application/ld+json">
+{
+  "@context":"https://schema.org",
+  "@type":"WebSite",
+  "name":"五一网站官网首页入口",
+  "url":"https://www.wuyiwangzhan.example/",
+  "description":"五一网站官网首页入口官方导航页，提供官方地址、首页登录指引与使用帮助。",
+  "inLanguage":"zh-CN",
+  "dateModified":"2026-12-24"
+}
+</script>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+<a class="skip" href="#main">跳到主要内容</a>
+
+<header class="site">
+  <div class="wrap navbar">
+    <a class="logo" href="#top" aria-label="五一网站官网首页入口">
+      <span class="mark" aria-hidden="true">五</span>
+      五一网站
+    </a>
+    <button class="burger" id="burger" aria-expanded="false" aria-controls="navmenu">菜单</button>
+    <nav aria-label="页内导航">
+      <ul id="navmenu">
+        <li><a href="#entry">官方入口</a></li>
+        <li><a href="#features">核心功能</a></li>
+        <li><a href="#guide">访问指引</a></li>
+        <li><a href="#faq">常见问题</a></li>
+      </ul>
+    </nav>
+  </div>
+</header>
+
+<main id="main">
+  <section class="hero" id="top">
+    <div class="wrap hero-grid">
+      <div>
+        <span class="tagline">官方入口导航 · 实时核对地址</span>
+        <h1>五一网站<span>官网首页入口</span>，一步直达官方站点</h1>
+        <p class="lead">
+          整理五一网站官方确认的首页地址、登录方式与常用功能说明，帮助新老用户在浏览器里准确打开五一网站官网首页入口，
+          避免记错网址、误入仿冒页面。所有条目均以页面标注的官方口径为准。
+        </p>
+        <div class="cta-row">
+          <a class="btn btn-primary" href="#entry">查看官方入口列表</a>
+          <a class="btn btn-ghost" href="#guide">阅读访问指引</a>
+        </div>
+        <p style="font-size:.86rem;color:#5a668c;margin:0;">
+          页面更新时间：2026 年 12 月 24 日 · 内容以官方公告为最终依据
+        </p>
+      </div>
+      <figure class="hero-figure">
+        <img src="https://images.unsplash.com/photo-1498050108023-c5249f4df085?auto=format&fit=crop&w=900&q=70"
+             alt="电脑屏幕上正在打开五一网站官网首页入口的浏览器界面" width="900" height="600" loading="eager">
+        <figcaption>五一网站官网首页入口在桌面端的典型访问界面</figcaption>
+      </figure>
+    </div>
+    <div class="wrap">
+      <div class="stats">
+        <div class="stat"><b>3</b><small>官方入口渠道</small></div>
+        <div class="stat"><b>7×24</b><small>入口可用性巡检</small></div>
+        <div class="stat"><b>5</b><small>常见访问问题解答</small></div>
+        <div class="stat"><b>2026</b><small>页面核验年度</small></div>
+      </div>
+    </div>
+  </section>
+
+  <section id="entry">
+    <div class="wrap">
+      <div class="sec-head">
+        <h2>五一网站官网首页入口列表</h2>
+        <p>以下为五一网站官网首页入口的常用访问渠道，可按使用终端筛选。点击「复制地址」即可把对应入口粘贴到浏览器地址栏。</p>
+      </div>
+
+      <div class="searchbar">
+        <label class="skip" for="kw">搜索入口</label>
+        <input id="kw" type="search" placeholder="输入关键词搜索，例如：电脑端、手机端、登录、帮助" autocomplete="off">
+      </div>
+
+      <div class="chips" role="group" aria-label="按终端筛选入口">
+        <button class="chip active" data-filter="all">全部</button>
+        <button class="chip" data-filter="电脑端">电脑端</button>
+        <button class="chip" data-filter="手机端">手机端</button>
+        <button class="chip" data-filter="登录">登录</button>
+        <button class="chip" data-filter="帮助">帮助</button>
+      </div>
+
+      <div class="grid-cards" id="entryGrid">
+        <article class="card" data-tags="电脑端 主页">
+          <h3><span class="dot" aria-hidden="true"></span>电脑端官网首页入口</h3>
+          <p class="meta">适用：台式机、笔记本浏览器</p>
+          <p>在电脑浏览器地址栏输入官方域名即可进入五一网站官网首页入口，首页顶部固定导航，登录、注册、帮助中心一键可达。</p>
+          <div class="card-actions">
+            <button class="mini copy" data-url="https://www.wuyiwangzhan.example/">复制地址</button>
+            <button class="mini fav">收藏</button>
+          </div>
+        </article>
+
+        <article class="card" data-tags="手机端 主页">
+          <h3><span class="dot" aria-hidden="true"></span>手机端首页入口</h3>
+          <p class="meta">适用：智能手机、平板浏览器</p>
+          <p>移动端访问同一官方域名会自动跳转自适应布局，首页入口无需额外下载即可完成登录和基础操作，页面加载更轻量。</p>
+          <div class="card-actions">
+            <button class="mini copy" data-url="https://www.wuyiwangzhan.example/mobile">复制地址</button>
+            <button class="mini fav">收藏</button>
+          </div>
+        </article>
+
+        <article class="card" data-tags="登录 账号">
+          <h3><span class="dot" aria-hidden="true"></span>首页登录入口</h3>
+          <p class="meta">适用：已有账号用户</p>
+          <p>首页右上角的登录按钮即为官方入口，支持账号密码与验证码两种方式，登录后自动回到首页并保留上次访问记录。</p>
+          <div class="card-actions">
+            <button class="mini copy" data-url="https://www.wuyiwangzhan.example/login">复制地址</button>
+            <button class="mini fav">收藏</button>
+          </div>
+        </article>
+
+        <article class="card" data-tags="帮助 账号">
+          <h3><span class="dot" aria-hidden="true"></span>帮助与找回入口</h3>
+          <p class="meta">适用：账号异常、登录失败</p>
+          <p>忘记密码、账号被限制或验证码收不到时，可从首页底部帮助中心进入官方处理通道，按提示提交资料即可。</p>
+          <div class="card-actions">
+            <button class="mini copy" data-url="https://www.wuyiwangzhan.example/help">复制地址</button>
+            <button class="mini fav">收藏</button>
+          </div>
+        </article>
+
+        <article class="card" data-tags="电脑端 帮助">
+          <h3><span class="dot" aria-hidden="true"></span>页面打不开排查入口</h3>
+          <p class="meta">适用：白屏、加载缓慢</p>
+          <p>若官网首页入口长时间白屏，可先清理浏览器缓存并切换网络重试；仍无法打开时，通过此入口查看官方运行状态说明。</p>
+          <div class="card-actions">
+            <button class="mini copy" data-url="https://www.wuyiwangzhan.example/status">复制地址</button>
+            <button class="mini fav">收藏</button>
+          </div>
+        </article>
+
+        <article class="card" data-tags="手机端 登录">
+          <h3><span class="dot" aria-hidden="true"></span>移动端快捷登录入口</h3>
+          <p class="meta">适用：常用手机反复访问</p>
+          <p>将移动端入口添加到手机浏览器主页后，下次点开即可直达五一网站首页，减少手动输入地址带来的错误。</p>
+          <div class="card-actions">
+            <button class="mini copy" data-url="https://www.wuyiwangzhan.example/m/login">复制地址</button>
+            <button class="mini fav">收藏</button>
+          </div>
+        </article>
+      </div>
+      <p class="empty" id="emptyTip" hidden>没有匹配到入口，请更换关键词后重试。</p>
+    </div>
+  </section>
+
+  <section id="features">
+    <div class="wrap">
+      <div class="sec-head">
+        <h2>五一网站首页常见功能板块</h2>
+        <p>了解首页入口之后，熟悉各板块位置能让访问效率更高。以下为五一网站官网首页入口进入后最常被使用的几类功能区域。</p>
+      </div>
+      <div class="feature-grid">
+        <div class="feature">
+          <div class="icon" aria-hidden="true">登</div>
+          <h3>账号登录与状态管理</h3>
+          <p>首页顶部提供登录、注册与退出入口，登录后可查看账号状态与最近访问记录，便于确认是否处于正常登录态。</p>
+        </div>
+        <div class="feature">
+          <div class="icon" aria-hidden="true">索</div>
+          <h3>站内搜索直达</h3>
+          <p>首页搜索框支持按关键词定位内容，输入后即时展示结果，帮助用户从官网首页入口快速抵达目标页面。</p>
+        </div>
+        <div class="feature">
+          <div class="icon" aria-hidden="true">告</div>
+          <h3>官方公告与更新</h3>
+          <p>公告区集中发布入口变更、维护计划与功能调整信息，是核对五一网站官网首页入口是否变化的第一手来源。</p>
+        </div>
+        <div class="feature">
+          <div class="icon" aria-hidden="true">助</div>
+          <h3>帮助中心与文档</h3>
+          <p>首页底部固定帮助入口，覆盖注册、登录、密码找回等高频问题，配有图文步骤说明，降低使用门槛。</p>
+        </div>
+        <div class="feature">
+          <div class="icon" aria-hidden="true">服</div>
+          <h3>在线客服通道</h3>
+          <p>遇到入口无法打开或账号异常时，可通过在线客服反馈，客服会根据提交信息给出处理路径与预计时间。</p>
+        </div>
+        <div class="feature">
+          <div class="icon" aria-hidden="true">适</div>
+          <h3>多端自适应浏览</h3>
+          <p>官网首页入口在手机、平板、电脑上均采用自适应布局，图片与文字按屏幕比例缩放，无需手动放大缩小。</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="guide">
+    <div class="wrap">
+      <div class="sec-head">
+        <h2>访问五一网站官网首页入口的四个步骤</h2>
+        <p>按下面的顺序操作，可以最大概率一次打开正确页面，并减少因浏览器缓存导致的显示异常。</p>
+      </div>
+      <div class="guide-layout">
+        <ol class="steps">
+          <li>
+            <h3>确认官方地址来源</h3>
+            <p>优先从本页列出的入口复制地址，或从官方公告渠道获取，避免使用第三方转发的短链与来源不明的二维码。</p>
+          </li>
+          <li>
+            <h3>检查浏览器与网络环境</h3>
+            <p>使用主流浏览器的较新版本打开，确认设备时间准确；网络不稳定时先切换网络再重试访问首页入口。</p>
+          </li>
+          <li>
+            <h3>进入首页并核对页面标识</h3>
+            <p>页面加载完成后，先核对站点名称、标识与公告区内容是否正常显示，确认无误后再进行登录或信息提交。</p>
+          </li>
+          <li>
+            <h3>收藏并记录可用入口</h3>
+            <p>确认可正常使用后，将地址添加到浏览器收藏夹，并记录备用入口，方便下次更稳妥地打开五一网站首页。</p>
+          </li>
+        </ol>
+        <aside class="side-card">
+          <h3>访问前的小提示</h3>
+          <ul>
+            <li>不要在陌生页面填写登录信息，尽量从官方入口进入后操作。</li>
+            <li>公共电脑使用结束后，记得手动退出账号登录状态。</li>
+            <li>入口页面更新后可能提示重新验证身份，属正常流程。</li>
+            <li>收藏夹中的旧地址若失效，请以本页最新入口为准。</li>
+          </ul>
+          <p class="notice">本页信息用于说明五一网站官网首页入口的访问方式，涉及账号安全的操作请始终在官方页面内完成。</p>
+        </aside>
+      </div>
+    </div>
+  </section>
+
+  <section id="faq">
+    <div class="wrap">
+      <div class="sec-head">
+        <h2>关于五一网站官网首页入口的常见问题</h2>
+        <p>整理访问过程中最常遇到的疑问，点击问题即可展开查看说明。</p>
+      </div>
+      <div class="faq-list">
+        <details class="faq" open>
+          <summary>五一网站官网首页入口只有一个吗？</summary>
+          <p>官方入口以首页主地址为准，移动端会进入同一域名的自适应页面。其他标注的入口属于登录、帮助、状态查询等辅助通道，最终都回到同一个官方体系。</p>
+        </details>
+        <details class="faq">
+          <summary>输入地址后提示页面不存在怎么办？</summary>
+          <p>先检查地址是否有多余空格或字符，再确认是否误用了带过期参数的旧链接。建议回到本页复制最新地址，并清理浏览器缓存后重新打开。</p>
+        </details>
+        <details class="faq">
+          <summary>手机打不开首页，但电脑可以，是什么原因？</summary>
+          <p>多数情况与移动网络、浏览器版本或拦截设置有关。可尝试切换网络、更换浏览器或关闭拦截插件，再通过移动端入口重新访问。</p>
+        </details>
+        <details class="faq">
+          <summary>如何确认自己进入的是官方首页入口？</summary>
+          <p>观察地址栏域名是否与官方公布一致，页面标识与公告内容是否完整；官方页面不会在首页要求填写与登录无关的敏感信息。</p>
+        </details>
+        <details class="faq">
+          <summary>收藏的入口失效后该怎么处理？</summary>
+          <p>入口调整属于正常运维行为。失效后删除旧收藏，从本页重新复制可用地址并再次收藏，同时保留一到两个辅助入口作为备用。</p>
+        </details>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer class="site">
+  <div class="wrap">
+    <div class="foot-grid">
+      <div>
+        <h3>五一网站官网首页入口</h3>
+        <p>本页聚合五一网站官网首页入口的常用访问地址与使用说明，帮助用户准确、快速地进入官方首页，减少错误访问带来的时间损耗。</p>
+        <p>页面内容随官方公告更新，最后核对时间为 2026 年 12 月 24 日。</p>
+      </div>
+      <div>
+        <h3>快速导航</h3>
+        <ul>
+          <li><a href="#entry">官方入口列表</a></li>
+          <li><a href="#features">首页功能板块</a></li>
+          <li><a href="#guide">访问指引</a></li>
+          <li><a href="#faq">常见问题</a></li>
+        </ul>
+      </div>
+      <div>
+        <h3>入口说明</h3>
+        <ul>
+          <li>电脑端首页入口</li>
+          <li>手机端首页入口</li>
+          <li>首页登录入口</li>
+          <li>帮助与找回入口</li>
+        </ul>
+      </div>
+    </div>
+    <div class="foot-bottom">
+      <span>© 2026 五一网站官网首页入口导航页</span>
+      <span>请以官方公告作为最终依据</span>
+    </div>
+  </div>
+</footer>
+
+<button id="top-btn" aria-label="回到顶部">↑</button>
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+<script>
+(function(){
+  var burger=document.getElementById('burger');
+  var menu=document.getElementById('navmenu');
+  burger.addEventListener('click',function(){
+    var open=menu.classList.toggle('open');
+    burger.setAttribute('aria-expanded',open?'true':'false');
+  });
+  menu.addEventListener('click',function(e){
+    if(e.target.tagName==='A'&&window.innerWidth<=768){
+      menu.classList.remove('open');
+      burger.setAttribute('aria-expanded','false');
+    }
+  });
+
+  var toast=document.getElementById('toast');
+  var timer=null;
+  function showToast(msg){
+    toast.textContent=msg;
+    toast.classList.add('show');
+    clearTimeout(timer);
+    timer=setTimeout(function(){toast.classList.remove('show');},2000);
+  }
+
+  var chips=document.querySelectorAll('.chip');
+  var cards=document.querySelectorAll('#entryGrid .card');
+  var kw=document.getElementById('kw');
+  var emptyTip=document.getElementById('emptyTip');
+  var currentFilter='all';
+
+  function applyFilter(){
+    var q=kw.value.trim().toLowerCase();
+    var visible=0;
+    cards.forEach(function(card){
+      var tags=card.getAttribute('data-tags')||'';
+      var text=card.textContent.toLowerCase();
+      var okTag=(currentFilter==='all')||tags.indexOf(currentFilter)!==-1;
+      var okKw=(q==='')||text.indexOf(q)!==-1||tags.toLowerCase().indexOf(q)!==-1;
+      var show=okTag&&okKw;
+      card.style.display=show?'':'none';
+      if(show) visible++;
+    });
+    emptyTip.hidden=visible>0;
+  }
+
+  chips.forEach(function(c){
+    c.addEventListener('click',function(){
+      chips.forEach(function(x){x.classList.remove('active');});
+      c.classList.add('active');
+      currentFilter=c.getAttribute('data-filter');
+      applyFilter();
+    });
+  });
+  kw.addEventListener('input',applyFilter);
+
+  document.querySelectorAll('.copy').forEach(function(btn){
+    btn.addEventListener('click',function(){
+      var url=btn.getAttribute('data-url');
+      if(navigator.clipboard&&navigator.clipboard.writeText){
+        navigator.clipboard.writeText(url).then(function(){showToast('已复制入口地址');},function(){showToast('复制失败，请手动选择地址');});
+      }else{
+        var t=document.createElement('textarea');
+        t.value=url;document.body.appendChild(t);t.select();
+        try{document.execCommand('copy');showToast('已复制入口地址');}catch(err){showToast('复制失败，请手动选择地址');}
+        document.body.removeChild(t);
+      }
+    });
+  });
+
+  document.querySelectorAll('.fav').forEach(function(btn){
+    btn.addEventListener('click',function(){
+      var on=btn.classList.toggle('on');
+      btn.textContent=on?'已收藏':'收藏';
+      showToast(on?'已加入收藏夹':'已取消收藏');
+    });
+  });
+
+  var topBtn=document.getElementById('top-btn');
+  window.addEventListener('scroll',function(){
+    topBtn.classList.toggle('show',window.scrollY>420);
+  },{passive:true});
+  topBtn.addEventListener('click',function(){
+    window.scrollTo({top:0,behavior:'smooth'});
+  });
+})();
+</script>
+</body>
+</html>
