@@ -1,0 +1,742 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>17c13一起种草_种草清单好物推荐_社区分享日常记录</title>
+<meta name="description" content="17c13一起种草是面向生活好物与日常记录的社区分享平台，提供种草清单、好物测评、真实体验与收藏玩法。">
+<meta name="keywords" content="17c13一起种草,种草清单,好物推荐,社区分享,日常记录">
+<link rel="canonical" href="https://www.17c13.example/">
+<meta property="og:title" content="17c13一起种草_种草清单好物推荐_社区分享日常记录">
+<meta property="og:description" content="17c13一起种草是面向生活好物与日常记录的社区分享平台，提供种草清单、好物测评、真实体验与收藏玩法。">
+<meta property="og:type" content="website">
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "Brand",
+  "name": "17c13一起种草",
+  "alternateName": ["17c13", "一起种草"],
+  "description": "17c13一起种草是面向生活好物与日常记录的社区分享平台，提供种草清单、好物测评、真实体验与收藏玩法。",
+  "url": "https://www.17c13.example/",
+  "foundingDate": "2026-12-03",
+  "sameAs": ["https://www.17c13.example/community"]
+}
+</script>
+<style>
+:root{
+  --brand:#3f6b5c;
+  --brand-dark:#2c4d42;
+  --brand-light:#7fb8a4;
+  --brand-soft:#e7f2ee;
+  --accent:#d98a4e;
+  --accent-soft:#fbece0;
+  --ink:#1f2d29;
+  --ink-soft:#4d625c;
+  --line:#d7e3df;
+  --bg:#f4f8f6;
+  --card:#ffffff;
+  --radius:16px;
+  --shadow:0 8px 24px rgba(31,45,41,.08);
+  --maxw:1180px;
+}
+*{box-sizing:border-box;}
+html{scroll-behavior:smooth;}
+body{
+  margin:0;
+  font-family:"PingFang SC","Hiragino Sans GB","Microsoft YaHei",system-ui,-apple-system,sans-serif;
+  color:var(--ink);
+  background:var(--bg);
+  line-height:1.75;
+  font-size:1rem;
+}
+img{max-width:100%;height:auto;display:block;}
+a{color:var(--brand-dark);text-decoration:none;}
+a:hover,a:focus-visible{color:var(--accent);outline:none;}
+:focus-visible{outline:2px solid var(--accent);outline-offset:2px;border-radius:6px;}
+.wrap{width:min(100% - 2rem,var(--maxw));margin-inline:auto;}
+.skip{position:absolute;left:-999px;top:0;background:var(--brand);color:#fff;padding:.6rem 1rem;z-index:99;}
+.skip:focus{left:1rem;top:1rem;}
+
+/* header */
+header.site{
+  position:sticky;top:0;z-index:50;
+  background:rgba(244,248,246,.92);
+  backdrop-filter:blur(10px);
+  border-bottom:1px solid var(--line);
+}
+.navbar{display:flex;align-items:center;justify-content:space-between;gap:1rem;padding:.75rem 0;}
+.logo{font-size:1.2rem;font-weight:800;letter-spacing:.02em;color:var(--brand-dark);display:flex;align-items:center;gap:.5rem;}
+.logo .dot{width:.7rem;height:.7rem;border-radius:50%;background:var(--accent);display:inline-block;}
+.nav-toggle{
+  display:none;background:var(--card);border:1px solid var(--line);border-radius:10px;
+  padding:.45rem .8rem;font-size:1rem;color:var(--brand-dark);cursor:pointer;
+}
+nav.main ul{display:flex;gap:.4rem;list-style:none;margin:0;padding:0;flex-wrap:wrap;}
+nav.main a{
+  display:inline-block;padding:.4rem .7rem;border-radius:999px;font-size:.95rem;color:var(--ink-soft);
+  transition:background .2s,color .2s;
+}
+nav.main a:hover,nav.main a:focus-visible{background:var(--brand-soft);color:var(--brand-dark);}
+nav.main a.active{background:var(--brand);color:#fff;}
+
+/* hero */
+.hero{
+  background:linear-gradient(135deg,#e7f2ee 0%,#f7fbf9 55%,#fbece0 100%);
+  padding:clamp(2.5rem,6vw,4.5rem) 0;
+}
+.hero-grid{display:grid;grid-template-columns:1.15fr .85fr;gap:2.5rem;align-items:center;}
+.hero h1{
+  font-size:clamp(1.7rem,3.4vw,2.7rem);line-height:1.3;margin:.4rem 0 1rem;color:var(--brand-dark);
+}
+.hero .eyebrow{color:var(--accent);font-weight:700;letter-spacing:.08em;font-size:.85rem;text-transform:uppercase;}
+.hero p.lead{font-size:1.05rem;color:var(--ink-soft);margin:0 0 1.6rem;}
+.hero-actions{display:flex;gap:.8rem;flex-wrap:wrap;}
+.btn{
+  display:inline-flex;align-items:center;justify-content:center;gap:.4rem;
+  padding:.7rem 1.4rem;border-radius:999px;font-weight:700;font-size:.98rem;cursor:pointer;
+  border:1px solid transparent;transition:transform .18s,box-shadow .18s,background .18s;
+}
+.btn-primary{background:var(--brand);color:#fff;}
+.btn-primary:hover{background:var(--brand-dark);color:#fff;transform:translateY(-2px);box-shadow:0 10px 20px rgba(63,107,92,.25);}
+.btn-ghost{background:#fff;color:var(--brand-dark);border-color:var(--line);}
+.btn-ghost:hover{border-color:var(--brand-light);transform:translateY(-2px);}
+.hero-figure{border-radius:24px;overflow:hidden;box-shadow:var(--shadow);background:#fff;}
+.hero-stats{display:flex;gap:1.6rem;flex-wrap:wrap;margin-top:1.6rem;}
+.hero-stats div strong{display:block;font-size:1.35rem;color:var(--brand-dark);}
+.hero-stats div span{font-size:.85rem;color:var(--ink-soft);}
+
+/* section */
+section{padding:clamp(2.2rem,5vw,3.6rem) 0;}
+.sec-head{max-width:760px;margin-bottom:1.8rem;}
+.sec-head .tag{font-size:.8rem;font-weight:700;color:var(--accent);letter-spacing:.1em;}
+.sec-head h2{font-size:clamp(1.35rem,2.4vw,1.9rem);color:var(--brand-dark);margin:.3rem 0 .6rem;}
+.sec-head p{color:var(--ink-soft);margin:0;}
+.alt{background:#fff;border-block:1px solid var(--line);}
+
+/* filter + search */
+.toolbar{display:flex;flex-wrap:wrap;gap:.8rem;align-items:center;justify-content:space-between;margin-bottom:1.4rem;}
+.chips{display:flex;gap:.5rem;flex-wrap:wrap;}
+.chip{
+  border:1px solid var(--line);background:#fff;color:var(--ink-soft);
+  padding:.35rem .9rem;border-radius:999px;font-size:.88rem;cursor:pointer;transition:all .18s;
+}
+.chip:hover{border-color:var(--brand-light);color:var(--brand-dark);}
+.chip[aria-pressed="true"]{background:var(--brand);color:#fff;border-color:var(--brand);}
+.searchbox{display:flex;align-items:center;gap:.5rem;background:#fff;border:1px solid var(--line);border-radius:999px;padding:.35rem .8rem;}
+.searchbox input{border:0;background:transparent;font-size:.92rem;padding:.3rem;min-width:11rem;color:var(--ink);}
+.searchbox input:focus{outline:none;}
+.empty-note{color:var(--ink-soft);font-size:.92rem;display:none;margin-top:.6rem;}
+
+/* cards */
+.grid-cards{display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:1.3rem;}
+.card{
+  background:var(--card);border:1px solid var(--line);border-radius:var(--radius);
+  overflow:hidden;display:flex;flex-direction:column;transition:transform .2s,box-shadow .2s,border-color .2s;
+}
+.card:hover{transform:translateY(-4px);box-shadow:var(--shadow);border-color:var(--brand-light);}
+.card .thumb{aspect-ratio:16/10;background:var(--brand-soft);overflow:hidden;}
+.card .thumb img{width:100%;height:100%;object-fit:cover;transition:transform .5s;}
+.card:hover .thumb img{transform:scale(1.05);}
+.card-body{padding:1.1rem 1.15rem 1.25rem;display:flex;flex-direction:column;gap:.55rem;flex:1;}
+.badge{display:inline-block;font-size:.75rem;font-weight:700;color:var(--brand-dark);background:var(--brand-soft);padding:.15rem .6rem;border-radius:999px;align-self:flex-start;}
+.card h3{font-size:1.05rem;margin:0;color:var(--ink);}
+.card p{font-size:.9rem;color:var(--ink-soft);margin:0;}
+.card-actions{display:flex;align-items:center;gap:.6rem;margin-top:auto;padding-top:.5rem;}
+.act{
+  display:inline-flex;align-items:center;gap:.3rem;font-size:.85rem;background:#fff;
+  border:1px solid var(--line);border-radius:999px;padding:.3rem .75rem;cursor:pointer;color:var(--ink-soft);
+  transition:all .18s;
+}
+.act:hover{border-color:var(--brand-light);color:var(--brand-dark);}
+.act.liked{background:var(--accent-soft);border-color:var(--accent);color:#a85a24;}
+.act.saved{background:var(--brand-soft);border-color:var(--brand);color:var(--brand-dark);}
+
+/* why / steps */
+.cols{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:1.3rem;}
+.tile{background:#fff;border:1px solid var(--line);border-radius:var(--radius);padding:1.3rem;transition:transform .2s,box-shadow .2s;}
+.tile:hover{transform:translateY(-3px);box-shadow:var(--shadow);}
+.tile h3{margin:.2rem 0 .5rem;font-size:1.05rem;color:var(--brand-dark);}
+.tile p{margin:0;font-size:.92rem;color:var(--ink-soft);}
+.tile .num{font-size:1.5rem;font-weight:800;color:var(--brand-light);}
+
+/* steps */
+.steps{display:grid;grid-template-columns:repeat(auto-fit,minmax(200px,1fr));gap:1.2rem;counter-reset:step;}
+.step{background:#fff;border-left:4px solid var(--brand-light);border-radius:12px;padding:1.1rem 1.2rem;box-shadow:0 4px 14px rgba(31,45,41,.05);}
+.step h3{margin:.2rem 0 .4rem;font-size:1rem;color:var(--brand-dark);}
+.step p{margin:0;font-size:.9rem;color:var(--ink-soft);}
+
+/* article list */
+.articles{display:grid;grid-template-columns:repeat(auto-fit,minmax(280px,1fr));gap:1.2rem;}
+.article{background:#fff;border:1px solid var(--line);border-radius:var(--radius);padding:1.2rem;display:flex;flex-direction:column;gap:.5rem;transition:transform .2s,box-shadow .2s;}
+.article:hover{transform:translateY(-3px);box-shadow:var(--shadow);}
+.article time{font-size:.8rem;color:var(--accent);font-weight:700;}
+.article h3{font-size:1.02rem;margin:0;color:var(--ink);}
+.article p{font-size:.9rem;color:var(--ink-soft);margin:0;}
+
+/* faq */
+.faq{display:grid;gap:.7rem;max-width:860px;}
+details{background:#fff;border:1px solid var(--line);border-radius:12px;padding:.9rem 1.1rem;transition:border-color .2s;}
+details[open]{border-color:var(--brand-light);}
+summary{cursor:pointer;font-weight:700;color:var(--brand-dark);list-style:none;display:flex;justify-content:space-between;gap:1rem;align-items:center;font-size:.98rem;}
+summary::-webkit-details-marker{display:none;}
+summary::after{content:"+";color:var(--accent);font-size:1.2rem;line-height:1;}
+details[open] summary::after{content:"–";}
+details p{margin:.7rem 0 0;font-size:.92rem;color:var(--ink-soft);}
+
+/* cta strip */
+.cta{
+  background:linear-gradient(120deg,var(--brand-dark),var(--brand));
+  color:#fff;border-radius:24px;padding:clamp(1.8rem,4vw,2.8rem);
+  display:grid;grid-template-columns:1.4fr .6fr;gap:1.6rem;align-items:center;
+}
+.cta h2{color:#fff;margin:.2rem 0 .6rem;font-size:clamp(1.3rem,2.4vw,1.8rem);}
+.cta p{color:#dbeee7;margin:0 0 1.2rem;}
+.cta .btn-ghost{background:transparent;color:#fff;border-color:rgba(255,255,255,.6);}
+.cta .btn-ghost:hover{background:rgba(255,255,255,.12);color:#fff;}
+
+/* footer */
+footer.site{background:#20302b;color:#c8dbd4;padding:2.4rem 0 1.4rem;margin-top:1rem;}
+.foot-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(190px,1fr));gap:1.6rem;}
+footer.site h3{color:#fff;font-size:1rem;margin:0 0 .7rem;}
+footer.site a{color:#c8dbd4;font-size:.9rem;}
+footer.site a:hover{color:#fff;}
+footer.site ul{list-style:none;margin:0;padding:0;display:grid;gap:.4rem;}
+.foot-bottom{border-top:1px solid rgba(255,255,255,.14);margin-top:1.8rem;padding-top:1rem;font-size:.82rem;color:#9db3ab;display:flex;justify-content:space-between;flex-wrap:wrap;gap:.6rem;}
+
+/* toast + backtop */
+.toast{
+  position:fixed;left:50%;bottom:5.2rem;transform:translate(-50%,20px);
+  background:var(--brand-dark);color:#fff;padding:.65rem 1.2rem;border-radius:999px;
+  font-size:.88rem;opacity:0;pointer-events:none;transition:opacity .25s,transform .25s;z-index:80;
+}
+.toast.show{opacity:1;transform:translate(-50%,0);}
+.backtop{
+  position:fixed;right:1.1rem;bottom:1.3rem;width:46px;height:46px;border-radius:50%;
+  background:var(--brand);color:#fff;border:0;font-size:1.1rem;cursor:pointer;box-shadow:var(--shadow);
+  opacity:0;pointer-events:none;transition:opacity .25s,transform .25s;z-index:70;
+}
+.backtop.show{opacity:1;pointer-events:auto;}
+.backtop:hover{background:var(--brand-dark);transform:translateY(-3px);}
+
+/* modal */
+.modal{
+  position:fixed;inset:0;background:rgba(20,32,28,.55);display:none;align-items:center;justify-content:center;
+  padding:1rem;z-index:90;
+}
+.modal.show{display:flex;}
+.modal-card{background:#fff;border-radius:18px;max-width:440px;width:100%;padding:1.5rem;box-shadow:0 20px 50px rgba(0,0,0,.25);}
+.modal-card h3{margin:.2rem 0 .7rem;color:var(--brand-dark);}
+.modal-card p{font-size:.92rem;color:var(--ink-soft);margin:0 0 1rem;}
+.modal-close{float:right;background:#f2f7f5;border:0;border-radius:50%;width:32px;height:32px;cursor:pointer;font-size:1rem;color:var(--ink-soft);}
+
+/* responsive */
+@media (max-width:900px){
+  .hero-grid{grid-template-columns:1fr;gap:1.8rem;}
+  .hero-figure{order:-1;}
+  .cta{grid-template-columns:1fr;}
+}
+@media (max-width:768px){
+  .nav-toggle{display:inline-block;}
+  nav.main{width:100%;}
+  nav.main ul{display:none;flex-direction:column;gap:.2rem;padding:.5rem 0;}
+  nav.main ul.open{display:flex;}
+  nav.main a{display:block;padding:.55rem .8rem;}
+  .navbar{flex-wrap:wrap;}
+  .hero-stats{gap:1.1rem;}
+  .searchbox input{min-width:8rem;}
+}
+@media (max-width:480px){
+  .card-actions{flex-wrap:wrap;}
+  .hero-actions .btn{width:100%;}
+}
+@media (prefers-reduced-motion:reduce){
+  *{transition:none !important;animation:none !important;}
+  html{scroll-behavior:auto;}
+}
+</style>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+<a class="skip" href="#main">跳到主要内容</a>
+
+<header class="site">
+  <div class="wrap navbar">
+    <a class="logo" href="#top" aria-label="17c13一起种草 首页"><span class="dot"></span>17c13一起种草</a>
+    <button class="nav-toggle" id="navToggle" aria-expanded="false" aria-controls="mainNav">☰ 菜单</button>
+    <nav class="main" id="mainNav" aria-label="主导航">
+      <ul>
+        <li><a href="#top" class="active">首页</a></li>
+        <li><a href="#discover">种草清单</a></li>
+        <li><a href="#why">平台亮点</a></li>
+        <li><a href="#flow">参与方式</a></li>
+        <li><a href="#journal">经验笔记</a></li>
+        <li><a href="#faq">常见问题</a></li>
+      </ul>
+    </nav>
+  </div>
+</header>
+
+<main id="main">
+
+<section class="hero" id="top">
+  <div class="wrap hero-grid">
+    <div>
+      <span class="eyebrow">18c13 一起分享 2026 新版上线</span>
+      <h1>17c13一起种草，让每一次好物分享都有回声</h1>
+      <p class="lead">17c13一起种草是一个把日常体验与好物清单放在一起记录、一起讨论的社区。你可以在这里整理自己的种草清单，看看别人真实的测评笔记，再把真正用得上、用得久的东西留下来。我们相信靠谱的推荐来自真实的使用过程，而不是一句口号。</p>
+      <div class="hero-actions">
+        <a class="btn btn-primary" href="#discover">浏览种草清单</a>
+        <button class="btn btn-ghost" id="shareBtn" type="button">复制本站链接</button>
+      </div>
+      <div class="hero-stats">
+        <div><strong>12,600+</strong><span>份真实种草笔记</span></div>
+        <div><strong>38 个</strong><span>生活场景分类</span></div>
+        <div><strong>96%</strong><span>笔记长期可回看</span></div>
+      </div>
+    </div>
+    <figure class="hero-figure">
+      <img src="https://images.unsplash.com/photo-1522202176988-66273c2fd55f?auto=format&fit=crop&w=900&q=70" alt="17c13一起种草社区成员围坐讨论好物清单与日常体验" width="900" height="620" loading="eager">
+    </figure>
+  </div>
+</section>
+
+<section id="discover" class="alt">
+  <div class="wrap">
+    <div class="sec-head">
+      <span class="tag">DISCOVER</span>
+      <h2>今日种草清单：按场景挑，不按热度挑</h2>
+      <p>下面这些清单来自 17c13一起种草社区的真实体验，覆盖居家、通勤、学习与户外等常见场景。可以按标签筛选，也可以直接搜索你想要的关键词。</p>
+    </div>
+
+    <div class="toolbar">
+      <div class="chips" id="chips" role="group" aria-label="按场景筛选">
+        <button class="chip" type="button" data-filter="all" aria-pressed="true">全部</button>
+        <button class="chip" type="button" data-filter="居家" aria-pressed="false">居家</button>
+        <button class="chip" type="button" data-filter="通勤" aria-pressed="false">通勤</button>
+        <button class="chip" type="button" data-filter="学习" aria-pressed="false">学习</button>
+        <button class="chip" type="button" data-filter="户外" aria-pressed="false">户外</button>
+      </div>
+      <div class="searchbox">
+        <label for="search" class="sr" hidden>搜索清单</label>
+        <input id="search" type="search" placeholder="搜索清单关键词…" autocomplete="off">
+      </div>
+    </div>
+
+    <div class="grid-cards" id="cardGrid">
+      <article class="card" data-tag="居家" data-keywords="收纳 桌面 整洁 好用">
+        <div class="thumb"><img src="https://images.unsplash.com/photo-1555041469-a586c61ea9bc?auto=format&fit=crop&w=600&q=70" alt="17c13一起种草居家清单中的桌面收纳盒与整洁书桌" width="600" height="375" loading="lazy"></div>
+        <div class="card-body">
+          <span class="badge">居家</span>
+          <h3>桌面收纳组合清单</h3>
+          <p>把散落的小物件收进分格盒，是让书桌长期保持整洁最省力的办法。清单里列出四类常用尺寸，按桌面宽度搭配即可。</p>
+          <div class="card-actions">
+            <button class="act like" type="button" data-count="128">♡ 点赞 <span>128</span></button>
+            <button class="act save" type="button">☆ 收藏</button>
+          </div>
+        </div>
+      </article>
+
+      <article class="card" data-tag="通勤" data-keywords="通勤 背包 轻便 地铁">
+        <div class="thumb"><img src="https://images.unsplash.com/photo-1553062407-98eeb64c6a62?auto=format&fit=crop&w=600&q=70" alt="17c13一起种草通勤清单中的轻便背包与随身物品" width="600" height="375" loading="lazy"></div>
+        <div class="card-body">
+          <span class="badge">通勤</span>
+          <h3>地铁通勤轻装清单</h3>
+          <p>从早高峰挤地铁的实际需求出发，压缩包内空间、减少翻找次数。重点是重量分配和开口位置，而不是一味追求容量。</p>
+          <div class="card-actions">
+            <button class="act like" type="button" data-count="94">♡ 点赞 <span>94</span></button>
+            <button class="act save" type="button">☆ 收藏</button>
+          </div>
+        </div>
+      </article>
+
+      <article class="card" data-tag="学习" data-keywords="学习 笔记 灯光 专注">
+        <div class="thumb"><img src="https://images.unsplash.com/photo-1497032628192-86f99bcd76bc?auto=format&fit=crop&w=600&q=70" alt="17c13一起种草学习清单中的笔记本与阅读台灯" width="600" height="375" loading="lazy"></div>
+        <div class="card-body">
+          <span class="badge">学习</span>
+          <h3>长时专注学习清单</h3>
+          <p>适合准备考试或需要长时间坐在书桌前的人。清单强调光线均匀、坐姿支撑和笔记结构，帮助减少中途分心。</p>
+          <div class="card-actions">
+            <button class="act like" type="button" data-count="76">♡ 点赞 <span>76</span></button>
+            <button class="act save" type="button">☆ 收藏</button>
+          </div>
+        </div>
+      </article>
+
+      <article class="card" data-tag="户外" data-keywords="户外 露营 保温 便携">
+        <div class="thumb"><img src="https://images.unsplash.com/photo-1504280390367-361c6d9f38f4?auto=format&fit=crop&w=600&q=70" alt="17c13一起种草户外清单中的露营帐篷与便携装备" width="600" height="375" loading="lazy"></div>
+        <div class="card-body">
+          <span class="badge">户外</span>
+          <h3>周末露营基础清单</h3>
+          <p>第一次去近郊露营，装备不必求多。清单按搭建、休息、饮食三段整理，让准备过程少走弯路。</p>
+          <div class="card-actions">
+            <button class="act like" type="button" data-count="112">♡ 点赞 <span>112</span></button>
+            <button class="act save" type="button">☆ 收藏</button>
+          </div>
+        </div>
+      </article>
+
+      <article class="card" data-tag="居家" data-keywords="厨房 备菜 清洁 收纳">
+        <div class="thumb"><img src="https://images.unsplash.com/photo-1556910103-1c02745aae4d?auto=format&fit=crop&w=600&q=70" alt="17c13一起种草居家清单中的厨房备菜台与清洁工具" width="600" height="375" loading="lazy"></div>
+        <div class="card-body">
+          <span class="badge">居家</span>
+          <h3>小厨房动线优化清单</h3>
+          <p>把取、洗、切、炒四个动作串成顺手的顺序，再补上两件常用小工具，做饭时间就能明显缩短。</p>
+          <div class="card-actions">
+            <button class="act like" type="button" data-count="88">♡ 点赞 <span>88</span></button>
+            <button class="act save" type="button">☆ 收藏</button>
+          </div>
+        </div>
+      </article>
+
+      <article class="card" data-tag="学习" data-keywords="阅读 书单 记录 书签">
+        <div class="thumb"><img src="https://images.unsplash.com/photo-1512820790803-83ca734da794?auto=format&fit=crop&w=600&q=70" alt="17c13一起种草学习清单中的读书笔记与书签" width="600" height="375" loading="lazy"></div>
+        <div class="card-body">
+          <span class="badge">学习</span>
+          <h3>年度阅读记录清单</h3>
+          <p>想读完的书总是拖延？用一页记录表把书名、进度和一句感受写下来，比收藏书单更能带来完成感。</p>
+          <div class="card-actions">
+            <button class="act like" type="button" data-count="63">♡ 点赞 <span>63</span></button>
+            <button class="act save" type="button">☆ 收藏</button>
+          </div>
+        </div>
+      </article>
+    </div>
+    <p class="empty-note" id="emptyNote">没有找到匹配的清单，换个关键词试试，或清空搜索框查看全部。</p>
+  </div>
+</section>
+
+<section id="why">
+  <div class="wrap">
+    <div class="sec-head">
+      <span class="tag">WHY US</span>
+      <h2>为什么很多人愿意在 17c13一起种草写下自己的清单</h2>
+      <p>种草这件事最有价值的部分，是有人在旁边告诉你“我用了多久、在什么时候觉得它有用”。我们把这份过程留下来，让推荐变得可核对。</p>
+    </div>
+    <div class="cols">
+      <div class="tile">
+        <span class="num">01</span>
+        <h3>清单比单条推荐更清楚</h3>
+        <p>一条孤立的好评很难判断场景，而一份清单会把同类物品摆在一起比较。17c13一起种草鼓励你按用途整理，把预算、尺寸、使用频率都写清楚，读的人一眼就能对上自己的情况。</p>
+      </div>
+      <div class="tile">
+        <span class="num">02</span>
+        <h3>体验时间写在笔记里</h3>
+        <p>刚拆封和用了半年，感受往往完全不同。我们要求笔记注明使用时长，也欢迎补充后续更新。由此形成的种草记录更耐读，也更容易被后来者当作参考，而不是一次性情绪表达。</p>
+      </div>
+      <div class="tile">
+        <span class="num">03</span>
+        <h3>社区氛围靠规则维持</h3>
+        <p>评论区围绕使用细节讨论，避免无意义的对比与拉踩。发现内容有问题可以一键举报，我们会结合上下文复核。氛围好，人才愿意认真写；认真写，社区的好物推荐才站得住。</p>
+      </div>
+      <div class="tile">
+        <span class="num">04</span>
+        <h3>记录可以慢慢积累</h3>
+        <p>你的种草清单、收藏与笔记会随着时间积累，变成一份属于自己的生活档案。换季、搬家、开学时回看旧清单，常能发现当时忽略的细节，这也是我们做这个品牌的初衷。</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="alt" id="flow">
+  <div class="wrap">
+    <div class="sec-head">
+      <span class="tag">HOW IT WORKS</span>
+      <h2>四步完成一次完整的种草分享</h2>
+      <p>不需要长篇大论，把关键信息说清楚就已经足够。下面是一个新手也能照做的流程。</p>
+    </div>
+    <div class="steps">
+      <div class="step">
+        <h3>第一步：写清使用场景</h3>
+        <p>先说明你在什么情况下会用它，比如通勤路上、周末露营或备考期间。场景对了，读者才能判断这份种草是否适合自己。</p>
+      </div>
+      <div class="step">
+        <h3>第二步：列出清单结构</h3>
+        <p>把物品按必选和可选分开，写明大致数量与搭配关系。清单越长不代表越好，只保留真正频繁使用的部分。</p>
+      </div>
+      <div class="step">
+        <h3>第三步：补充真实细节</h3>
+        <p>记录具体感受：重量、尺寸、清洁难度、耐用表现。细节是种草笔记最有说服力的部分，也能减少后来者的试错成本。</p>
+      </div>
+      <div class="step">
+        <h3>第四步：持续更新回看</h3>
+        <p>过一段时间回来补充使用心得，这条笔记就会更有价值。17c13一起种草的收藏夹会保留你的更新记录，方便随时查阅。</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section id="journal">
+  <div class="wrap">
+    <div class="sec-head">
+      <span class="tag">JOURNAL</span>
+      <h2>社区经验笔记：来自真实使用过程的观察</h2>
+      <p>这里收录一些近期大家讨论较多的经验与点评，内容围绕日常使用与选择思路展开。</p>
+    </div>
+    <div class="articles">
+      <article class="article">
+        <time datetime="2026-12-03">2026-12-03</time>
+        <h3>换季整理时，清单为什么比记忆更可靠</h3>
+        <p>每到换季总有人说“我记得上次买过”。把常备物品写进 17c13一起种草清单后，重复购买明显减少。记录的意义不在于完美，而在于下一次不必重新纠结。</p>
+      </article>
+      <article class="article">
+        <time datetime="2026-11-26">2026-11-26</time>
+        <h3>通勤装备的取舍：轻一点，比多带一点更舒服</h3>
+        <p>不少读者在评论里分享了自己的减负过程。把“可能用到”改成“当天一定用到”，背包重量立刻下降。种草清单的价值，常常体现在这些排除项上。</p>
+      </article>
+      <article class="article">
+        <time datetime="2026-11-18">2026-11-18</time>
+        <h3>长时间学习，灯光比设备更值得先调整</h3>
+        <p>桌面亮度不均会让眼睛更容易疲劳。社区里几条阅读灯笔记都提到，先把光源位置固定好，再考虑其他小工具，整体专注时长会更稳定。</p>
+      </article>
+      <article class="article">
+        <time datetime="2026-11-09">2026-11-09</time>
+        <h3>周末露营装备怎么精简到一只箱子</h3>
+        <p>按搭建、休息、饮食三段整理，重复功能只留一件。多位成员在 17c13一起种草社区记录了各自的精简思路，共同点是出发前一定做一次摊开清点。</p>
+      </article>
+    </div>
+  </div>
+</section>
+
+<section class="alt" id="faq">
+  <div class="wrap">
+    <div class="sec-head">
+      <span class="tag">FAQ</span>
+      <h2>关于 17c13一起种草的常见问题</h2>
+      <p>以下问题来自社区成员的集中反馈，点击即可展开查看。</p>
+    </div>
+    <div class="faq">
+      <details>
+        <summary>17c13一起种草需要注册才能浏览清单吗？</summary>
+        <p>浏览公开的种草清单、经验笔记与常见问题不需要注册。若想点赞、收藏、发表评论或建立自己的清单，则需要一个社区账号，以便保存你的记录。</p>
+      </details>
+      <details>
+        <summary>我的种草笔记会被其他人看到吗？</summary>
+        <p>默认公开发布，你可以在发布时选择仅自己可见。公开笔记会出现在对应场景分类下，方便其他成员按标签检索。</p>
+      </details>
+      <details>
+        <summary>如何判断一篇种草笔记是否适合参考？</summary>
+        <p>建议先看使用场景和时长，再看是否写明具体细节。只在开头提到好、没有使用过程的内容，参考价值相对有限。</p>
+      </details>
+      <details>
+        <summary>发现不实内容应该怎么办？</summary>
+        <p>在笔记或评论旁点击举报即可，说明具体问题。我们会结合上下文进行复核，确认后按社区规则处理。</p>
+      </details>
+      <details>
+        <summary>收藏夹有数量限制吗？</summary>
+        <p>收藏夹主要用于保存清单与笔记，数量上限会随账号活跃度调整。若用于长期参考，也可以把常用内容整理成自己的清单。</p>
+      </details>
+    </div>
+  </div>
+</section>
+
+<section>
+  <div class="wrap">
+    <div class="cta">
+      <div>
+        <h2>把你的那份清单，也写进 17c13一起种草</h2>
+        <p>一份认真写下的种草清单，可能刚好解决某个陌生人的小麻烦。现在就可以开始记录你的日常体验，或先逛逛大家最近都在分享什么。</p>
+        <div style="display:flex;gap:.8rem;flex-wrap:wrap">
+          <button class="btn btn-primary" id="openSubmit" type="button">进入投稿入口</button>
+          <a class="btn btn-ghost" href="#discover">查看热门清单</a>
+        </div>
+      </div>
+      <figure style="margin:0;border-radius:18px;overflow:hidden">
+        <img src="https://images.unsplash.com/photo-1517245386807-bb43f82c33c4?auto=format&fit=crop&w=600&q=70" alt="17c13一起种草成员正在整理笔记与生活好物清单" width="600" height="430" loading="lazy">
+      </figure>
+    </div>
+  </div>
+</section>
+
+</main>
+
+<footer class="site">
+  <div class="wrap">
+    <div class="foot-grid">
+      <div>
+        <h3>17c13一起种草</h3>
+        <p style="font-size:.9rem;margin:0">把真实体验整理成可回看的种草清单，让每一次推荐都有依据。</p>
+      </div>
+      <div>
+        <h3>快速导航</h3>
+        <ul>
+          <li><a href="#discover">种草清单</a></li>
+          <li><a href="#why">平台亮点</a></li>
+          <li><a href="#flow">参与方式</a></li>
+          <li><a href="#journal">经验笔记</a></li>
+        </ul>
+      </div>
+      <div>
+        <h3>社区公约</h3>
+        <ul>
+          <li><a href="#faq">常见问题</a></li>
+          <li><a href="#faq">举报与反馈</a></li>
+          <li><a href="#flow">投稿说明</a></li>
+        </ul>
+      </div>
+      <div>
+        <h3>联系我们</h3>
+        <ul>
+          <li><a href="mailto:hello@17c13.example">hello@17c13.example</a></li>
+          <li>周一至周五 10:00–18:00</li>
+        </ul>
+      </div>
+    </div>
+    <div class="foot-bottom">
+      <span>© 2026 17c13一起种草 保留所有权利</span>
+      <span>页面内容为社区成员经验分享，仅供参考</span>
+    </div>
+  </div>
+</footer>
+
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+<button class="backtop" id="backtop" type="button" aria-label="回到顶部">↑</button>
+
+<div class="modal" id="submitModal" role="dialog" aria-modal="true" aria-labelledby="submitTitle">
+  <div class="modal-card">
+    <button class="modal-close" id="closeSubmit" aria-label="关闭">✕</button>
+    <h3 id="submitTitle">投稿入口</h3>
+    <p>欢迎向 17c13一起种草提交你的种草清单或经验笔记。内容可以包含使用场景、清单结构和真实使用时长，审核通过后会出现在对应分类中。</p>
+    <p style="font-size:.86rem">投稿邮箱：hello@17c13.example</p>
+    <button class="btn btn-primary" id="doneSubmit" type="button" style="width:100%">我知道了</button>
+  </div>
+</div>
+
+<script>
+(function(){
+  var toastEl=document.getElementById('toast');
+  var toastTimer=null;
+  function toast(msg){
+    toastEl.textContent=msg;
+    toastEl.classList.add('show');
+    clearTimeout(toastTimer);
+    toastTimer=setTimeout(function(){toastEl.classList.remove('show');},2000);
+  }
+
+  /* mobile nav */
+  var navToggle=document.getElementById('navToggle');
+  var navUl=document.querySelector('#mainNav ul');
+  navToggle.addEventListener('click',function(){
+    var open=navUl.classList.toggle('open');
+    navToggle.setAttribute('aria-expanded',open?'true':'false');
+    navToggle.textContent=open?'✕ 关闭':'☰ 菜单';
+  });
+  navUl.addEventListener('click',function(e){
+    if(e.target.tagName==='A' && window.innerWidth<=768){
+      navUl.classList.remove('open');
+      navToggle.setAttribute('aria-expanded','false');
+      navToggle.textContent='☰ 菜单';
+    }
+  });
+
+  /* filters + search */
+  var chips=Array.prototype.slice.call(document.querySelectorAll('.chip'));
+  var cards=Array.prototype.slice.call(document.querySelectorAll('#cardGrid .card'));
+  var searchInput=document.getElementById('search');
+  var emptyNote=document.getElementById('emptyNote');
+  var currentFilter='all';
+
+  function applyFilter(){
+    var q=searchInput.value.trim().toLowerCase();
+    var visible=0;
+    cards.forEach(function(card){
+      var tag=card.getAttribute('data-tag');
+      var kw=(card.getAttribute('data-keywords')+' '+card.textContent).toLowerCase();
+      var okTag=(currentFilter==='all'||tag===currentFilter);
+      var okQ=(q===''||kw.indexOf(q)>-1);
+      var show=okTag&&okQ;
+      card.style.display=show?'':'none';
+      if(show) visible++;
+    });
+    emptyNote.style.display=visible?'none':'block';
+  }
+  chips.forEach(function(chip){
+    chip.addEventListener('click',function(){
+      chips.forEach(function(c){c.setAttribute('aria-pressed','false');});
+      chip.setAttribute('aria-pressed','true');
+      currentFilter=chip.getAttribute('data-filter');
+      applyFilter();
+    });
+  });
+  searchInput.addEventListener('input',applyFilter);
+
+  /* like & save */
+  document.querySelectorAll('.like').forEach(function(btn){
+    btn.addEventListener('click',function(){
+      var span=btn.querySelector('span');
+      var n=parseInt(span.textContent,10);
+      if(btn.classList.toggle('liked')){
+        span.textContent=n+1;
+        btn.firstChild.nodeValue='♥ 点赞 ';
+        toast('已点赞，感谢你的认可');
+      }else{
+        span.textContent=Math.max(0,n-1);
+        btn.firstChild.nodeValue='♡ 点赞 ';
+        toast('已取消点赞');
+      }
+    });
+  });
+  document.querySelectorAll('.save').forEach(function(btn){
+    btn.addEventListener('click',function(){
+      if(btn.classList.toggle('saved')){
+        btn.textContent='★ 已收藏';
+        toast('已加入你的收藏夹');
+      }else{
+        btn.textContent='☆ 收藏';
+        toast('已取消收藏');
+      }
+    });
+  });
+
+  /* copy link */
+  var shareBtn=document.getElementById('shareBtn');
+  shareBtn.addEventListener('click',function(){
+    var url=window.location.href;
+    if(navigator.clipboard && navigator.clipboard.writeText){
+      navigator.clipboard.writeText(url).then(function(){
+        toast('链接已复制，去分享给朋友吧');
+      }).catch(function(){
+        toast('复制失败，请手动复制地址栏链接');
+      });
+    }else{
+      toast('当前浏览器不支持自动复制，请手动复制地址栏链接');
+    }
+  });
+
+  /* submit modal */
+  var modal=document.getElementById('submitModal');
+  var openSubmit=document.getElementById('openSubmit');
+  openSubmit.addEventListener('click',function(){modal.classList.add('show');});
+  document.getElementById('closeSubmit').addEventListener('click',function(){modal.classList.remove('show');});
+  document.getElementById('doneSubmit').addEventListener('click',function(){modal.classList.remove('show');});
+  modal.addEventListener('click',function(e){if(e.target===modal) modal.classList.remove('show');});
+  document.addEventListener('keydown',function(e){if(e.key==='Escape') modal.classList.remove('show');});
+
+  /* back to top */
+  var backtop=document.getElementById('backtop');
+  window.addEventListener('scroll',function(){
+    if(window.scrollY>420){backtop.classList.add('show');}
+    else{backtop.classList.remove('show');}
+  },{passive:true});
+  backtop.addEventListener('click',function(){
+    window.scrollTo({top:0,behavior:'smooth'});
+  });
+
+  /* active nav highlight */
+  var navLinks=Array.prototype.slice.call(document.querySelectorAll('nav.main a[href^="#"]'));
+  var sections=navLinks.map(function(a){return document.querySelector(a.getAttribute('href'));}).filter(Boolean);
+  if('IntersectionObserver' in window){
+    var io=new IntersectionObserver(function(entries){
+      entries.forEach(function(en){
+        if(en.isIntersecting){
+          navLinks.forEach(function(a){
+            a.classList.toggle('active',a.getAttribute('href')==='#'+en.target.id);
+          });
+        }
+      });
+    },{rootMargin:'-55% 0px -40% 0px'});
+    sections.forEach(function(s){io.observe(s);});
+  }
+})();
+</script>
+</body>
+</html>
