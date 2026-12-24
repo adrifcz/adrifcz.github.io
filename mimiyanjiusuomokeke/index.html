@@ -1,0 +1,786 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>秘密研究所摩可可_可可研究实验室_可可风味探索</title>
+<meta name="description" content="秘密研究所摩可可带来可可豆风味研究、手工可可制品与可可文化故事，从产区到杯中的完整探索之旅。">
+<meta name="keywords" content="秘密研究所摩可可,可可研究实验室,可可风味探索">
+<link rel="canonical" href="https://www.mokekeke.example/">
+<meta property="og:title" content="秘密研究所摩可可_可可研究实验室_可可风味探索">
+<meta property="og:description" content="秘密研究所摩可可带来可可豆风味研究、手工可可制品与可可文化故事，从产区到杯中的完整探索之旅。">
+<meta property="og:type" content="website">
+<meta property="og:locale" content="zh_CN">
+<style>
+:root{
+  --ink:#1b1a22;
+  --ink-soft:#3c3a48;
+  --paper:#f6f3ef;
+  --paper-2:#ece6de;
+  --brand:#6d3f76;
+  --brand-2:#9b5f8f;
+  --accent:#c98a3e;
+  --accent-2:#e0aa63;
+  --line:#d8cfc4;
+  --ok:#2f7a5b;
+  --shadow:0 10px 30px rgba(27,26,34,.10);
+  --radius:16px;
+  --max:1120px;
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{
+  margin:0;
+  font-family:"Noto Sans SC","PingFang SC","Hiragino Sans GB","Microsoft YaHei",system-ui,sans-serif;
+  color:var(--ink);
+  background:var(--paper);
+  line-height:1.75;
+  font-size:16px;
+  -webkit-font-smoothing:antialiased;
+}
+img{max-width:100%;height:auto;display:block}
+a{color:var(--brand);text-decoration:none}
+a:hover{text-decoration:underline}
+h1,h2,h3{line-height:1.3;margin:0 0 .6em}
+h2{font-size:clamp(1.5rem,3vw,2.1rem)}
+h3{font-size:clamp(1.1rem,2vw,1.3rem)}
+p{margin:0 0 1em}
+ul{margin:0;padding-left:1.2em}
+:focus-visible{outline:3px solid var(--accent);outline-offset:3px;border-radius:6px}
+
+.wrap{width:min(var(--max),92vw);margin-inline:auto}
+
+/* header */
+.site-header{
+  position:sticky;top:0;z-index:50;
+  background:rgba(246,243,239,.92);
+  backdrop-filter:blur(10px);
+  border-bottom:1px solid var(--line);
+}
+.header-inner{display:flex;align-items:center;justify-content:space-between;gap:1rem;padding:.7rem 0}
+.logo{display:flex;align-items:center;gap:.6rem;font-weight:800;font-size:1.05rem;letter-spacing:.02em;color:var(--ink)}
+.logo:hover{text-decoration:none}
+.logo-mark{
+  width:34px;height:34px;border-radius:10px;flex:0 0 auto;
+  background:linear-gradient(135deg,var(--brand),var(--accent));
+  display:grid;place-items:center;color:#fff;font-size:.95rem;font-weight:700;
+}
+.nav-toggle{
+  display:none;background:var(--paper-2);border:1px solid var(--line);
+  border-radius:10px;padding:.5rem .7rem;font-size:.95rem;cursor:pointer;color:var(--ink);
+}
+nav ul{display:flex;gap:.2rem;list-style:none;margin:0;padding:0;flex-wrap:wrap}
+nav a{
+  display:block;padding:.45rem .8rem;border-radius:999px;color:var(--ink-soft);
+  font-size:.95rem;transition:background .2s,color .2s;
+}
+nav a:hover,nav a.is-active{background:var(--brand);color:#fff;text-decoration:none}
+
+/* hero */
+.hero{
+  position:relative;overflow:hidden;
+  background:linear-gradient(135deg,#2a1b33 0%,#4b2b4f 45%,#6d3f76 100%);
+  color:#f7f1ec;padding:clamp(3rem,7vw,5.5rem) 0 clamp(3rem,6vw,4.5rem);
+}
+.hero::after{
+  content:"";position:absolute;inset:0;
+  background:radial-gradient(circle at 82% 18%,rgba(201,138,62,.42),transparent 55%),
+             radial-gradient(circle at 12% 88%,rgba(155,95,143,.5),transparent 50%);
+  pointer-events:none;
+}
+.hero-grid{position:relative;z-index:1;display:grid;grid-template-columns:1.05fr .95fr;gap:clamp(1.5rem,4vw,3rem);align-items:center}
+.hero h1{font-size:clamp(1.9rem,4.6vw,3rem);letter-spacing:.01em;margin-bottom:.5em}
+.hero .lead{font-size:clamp(1rem,1.6vw,1.12rem);color:#e6dbe6;max-width:34em}
+.hero-tags{display:flex;flex-wrap:wrap;gap:.5rem;margin:1.2rem 0 1.6rem}
+.tag{font-size:.82rem;padding:.3rem .75rem;border-radius:999px;background:rgba(255,255,255,.14);border:1px solid rgba(255,255,255,.25);color:#f3e9f1}
+.btn-row{display:flex;flex-wrap:wrap;gap:.8rem}
+.btn{
+  display:inline-block;padding:.72rem 1.5rem;border-radius:999px;font-weight:600;
+  border:1px solid transparent;cursor:pointer;font-size:.95rem;transition:transform .18s,background .2s,color .2s;
+}
+.btn:hover{text-decoration:none;transform:translateY(-2px)}
+.btn-primary{background:var(--accent);color:#2a1b1b}
+.btn-primary:hover{background:var(--accent-2)}
+.btn-ghost{background:transparent;color:#f4ecf7;border-color:rgba(255,255,255,.5)}
+.btn-ghost:hover{background:rgba(255,255,255,.14)}
+.hero-figure{border-radius:var(--radius);overflow:hidden;box-shadow:0 20px 50px rgba(0,0,0,.35);border:1px solid rgba(255,255,255,.18)}
+.hero-figure img{aspect-ratio:4/3;object-fit:cover;width:100%}
+
+section{padding:clamp(2.6rem,5vw,4.2rem) 0}
+.section-head{max-width:46em;margin-bottom:2rem}
+.eyebrow{color:var(--brand-2);font-weight:700;letter-spacing:.18em;font-size:.78rem;text-transform:uppercase;margin-bottom:.5rem}
+.section-alt{background:var(--paper-2)}
+
+/* cards grid */
+.grid{display:grid;gap:1.4rem}
+.grid-3{grid-template-columns:repeat(3,1fr)}
+.grid-2{grid-template-columns:repeat(2,1fr)}
+.grid-4{grid-template-columns:repeat(4,1fr)}
+
+.card{
+  background:#fff;border:1px solid var(--line);border-radius:var(--radius);overflow:hidden;
+  display:flex;flex-direction:column;transition:transform .22s,box-shadow .22s;
+}
+.card:hover{transform:translateY(-6px);box-shadow:var(--shadow)}
+.card img{aspect-ratio:16/10;object-fit:cover;width:100%}
+.card-body{padding:1.1rem 1.15rem 1.25rem;display:flex;flex-direction:column;flex:1}
+.card-body h3{margin-bottom:.35em}
+.card-body p{color:var(--ink-soft);font-size:.94rem;margin-bottom:.9rem}
+.card-meta{margin-top:auto;display:flex;align-items:center;gap:.6rem;font-size:.82rem;color:var(--ink-soft)}
+.chip{font-size:.74rem;padding:.18rem .6rem;border-radius:999px;background:var(--paper-2);border:1px solid var(--line);color:var(--brand)}
+
+/* filter */
+.filter-bar{display:flex;flex-wrap:wrap;gap:.6rem;align-items:center;margin-bottom:1.6rem}
+.filter-btn{
+  background:#fff;border:1px solid var(--line);border-radius:999px;padding:.42rem 1rem;
+  font-size:.88rem;color:var(--ink-soft);cursor:pointer;transition:all .18s;
+}
+.filter-btn:hover{border-color:var(--brand-2);color:var(--brand)}
+.filter-btn[aria-pressed="true"]{background:var(--brand);border-color:var(--brand);color:#fff}
+.search-box{
+  margin-left:auto;display:flex;align-items:center;gap:.4rem;
+  background:#fff;border:1px solid var(--line);border-radius:999px;padding:.3rem .5rem .3rem 1rem;
+}
+.search-box input{border:0;background:transparent;font:inherit;font-size:.9rem;padding:.35rem 0;width:12rem;color:var(--ink)}
+.search-box input:focus{outline:none}
+.search-box button{
+  border:0;background:var(--brand);color:#fff;border-radius:999px;
+  padding:.4rem .9rem;font-size:.85rem;cursor:pointer;
+}
+.search-box button:hover{background:var(--brand-2)}
+.empty-hint{color:var(--ink-soft);font-size:.95rem;padding:1rem 0}
+
+/* notes / list */
+.notes{display:grid;grid-template-columns:1.1fr .9fr;gap:2rem;align-items:start}
+.note-item{
+  display:flex;gap:1rem;padding:1rem 0;border-bottom:1px dashed var(--line);
+}
+.note-item:last-child{border-bottom:0}
+.note-num{
+  flex:0 0 auto;width:40px;height:40px;border-radius:12px;display:grid;place-items:center;
+  background:var(--paper-2);color:var(--brand);font-weight:700;border:1px solid var(--line);
+}
+.note-item h3{margin-bottom:.2em;font-size:1.05rem}
+.note-item p{margin:0;color:var(--ink-soft);font-size:.93rem}
+.quote-card{
+  background:#fff;border-left:4px solid var(--accent);border-radius:12px;padding:1.3rem 1.4rem;
+  box-shadow:var(--shadow);
+}
+.quote-card blockquote{margin:0 0 .8rem;font-size:1.02rem;color:var(--ink)}
+.quote-card cite{font-style:normal;font-size:.86rem;color:var(--ink-soft)}
+
+/* stats */
+.stats{display:grid;grid-template-columns:repeat(4,1fr);gap:1rem;margin-top:2.2rem}
+.stat{background:#fff;border:1px solid var(--line);border-radius:14px;padding:1.1rem;text-align:center}
+.stat b{display:block;font-size:1.7rem;color:var(--brand);line-height:1.2}
+.stat span{font-size:.85rem;color:var(--ink-soft)}
+
+/* faq */
+.faq-list{display:grid;gap:.7rem;max-width:56em}
+.faq-item{background:#fff;border:1px solid var(--line);border-radius:12px;overflow:hidden}
+.faq-q{
+  width:100%;text-align:left;background:transparent;border:0;font:inherit;font-weight:600;
+  padding:1rem 1.1rem;display:flex;justify-content:space-between;gap:1rem;align-items:center;
+  cursor:pointer;color:var(--ink);
+}
+.faq-q:hover{color:var(--brand)}
+.faq-q .sign{color:var(--brand-2);font-size:1.2rem;transition:transform .2s}
+.faq-item.is-open .sign{transform:rotate(45deg)}
+.faq-a{padding:0 1.1rem 1.05rem;color:var(--ink-soft);font-size:.95rem;display:none}
+.faq-item.is-open .faq-a{display:block}
+
+/* action bar */
+.actions{display:flex;flex-wrap:wrap;gap:.7rem;margin-top:1.6rem}
+.act-btn{
+  display:inline-flex;align-items:center;gap:.45rem;background:#fff;border:1px solid var(--line);
+  border-radius:999px;padding:.5rem 1.1rem;font:inherit;font-size:.9rem;color:var(--ink-soft);
+  cursor:pointer;transition:all .18s;
+}
+.act-btn:hover{border-color:var(--brand-2);color:var(--brand);transform:translateY(-2px)}
+.act-btn.is-on{background:var(--brand);border-color:var(--brand);color:#fff}
+.act-btn.is-fav{background:var(--accent);border-color:var(--accent);color:#2a1b1b}
+.act-btn .dot{width:8px;height:8px;border-radius:50%;background:var(--ok);display:none}
+.act-btn.is-on .dot,.act-btn.is-fav .dot{display:inline-block;background:#fff}
+
+/* toast */
+.toast{
+  position:fixed;left:50%;bottom:2rem;transform:translate(-50%,1.2rem);
+  background:var(--ink);color:#fff;padding:.7rem 1.3rem;border-radius:999px;
+  font-size:.9rem;opacity:0;pointer-events:none;transition:opacity .25s,transform .25s;z-index:80;
+}
+.toast.is-show{opacity:1;transform:translate(-50%,0)}
+
+/* back to top */
+.to-top{
+  position:fixed;right:1.1rem;bottom:1.4rem;z-index:70;
+  width:46px;height:46px;border-radius:50%;border:1px solid var(--line);
+  background:#fff;color:var(--brand);font-size:1.1rem;cursor:pointer;box-shadow:var(--shadow);
+  opacity:0;pointer-events:none;transition:opacity .25s,transform .25s;
+}
+.to-top.is-show{opacity:1;pointer-events:auto}
+.to-top:hover{transform:translateY(-3px)}
+
+/* contact */
+.contact-grid{display:grid;grid-template-columns:1fr 1fr;gap:2rem}
+.contact-box{background:#fff;border:1px solid var(--line);border-radius:var(--radius);padding:1.4rem}
+.contact-box dl{display:grid;grid-template-columns:auto 1fr;gap:.45rem 1rem;margin:0}
+.contact-box dt{color:var(--brand);font-weight:600;font-size:.92rem}
+.contact-box dd{margin:0;color:var(--ink-soft);font-size:.93rem}
+
+/* footer */
+.site-footer{background:#221a2a;color:#cbc2d4;padding:2.4rem 0 1.6rem;margin-top:1rem}
+.footer-grid{display:grid;grid-template-columns:1.4fr 1fr 1fr;gap:1.8rem}
+.site-footer h3{color:#f2e9f4;font-size:1rem;margin-bottom:.7rem}
+.site-footer a{color:#cbc2d4}
+.site-footer a:hover{color:#fff}
+.footer-links{list-style:none;padding:0;margin:0;display:grid;gap:.4rem;font-size:.92rem}
+.copyright{border-top:1px solid rgba(255,255,255,.12);margin-top:1.8rem;padding-top:1.1rem;font-size:.84rem;color:#a89db4}
+
+/* responsive */
+@media (max-width:1024px){
+  .grid-4{grid-template-columns:repeat(2,1fr)}
+  .hero-grid{grid-template-columns:1fr}
+  .hero-figure{order:-1}
+  .notes{grid-template-columns:1fr}
+  .stats{grid-template-columns:repeat(2,1fr)}
+}
+@media (max-width:768px){
+  .nav-toggle{display:inline-block}
+  nav{position:absolute;top:100%;left:0;right:0;background:var(--paper);border-bottom:1px solid var(--line);display:none;box-shadow:var(--shadow)}
+  nav.is-open{display:block}
+  nav ul{flex-direction:column;padding:.6rem 4vw}
+  nav a{border-radius:10px}
+  .grid-3,.grid-2{grid-template-columns:1fr}
+  .contact-grid,.footer-grid{grid-template-columns:1fr}
+  .search-box{margin-left:0;width:100%}
+  .search-box input{width:100%}
+  .filter-bar{align-items:stretch}
+}
+@media (prefers-reduced-motion:reduce){
+  *{transition:none!important;animation:none!important}
+  html{scroll-behavior:auto}
+}
+</style>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+
+<header class="site-header">
+  <div class="wrap header-inner">
+    <a class="logo" href="#top">
+      <img src="data:image/svg+xml;utf8,%3Csvg xmlns='http://www.w3.org/2000/svg'/%3E" alt="" style="display:none">
+      <span class="logo-mark" aria-hidden="true">可</span>
+      <span>秘密研究所摩可可</span>
+    </a>
+    <button class="nav-toggle" id="navToggle" aria-expanded="false" aria-controls="mainNav">导航菜单</button>
+    <nav id="mainNav" aria-label="主导航">
+      <ul>
+        <li><a href="#about">品牌缘起</a></li>
+        <li><a href="#bean">可可豆档案</a></li>
+        <li><a href="#flavor">风味地图</a></li>
+        <li><a href="#craft">手工与工艺</a></li>
+        <li><a href="#faq">常见问题</a></li>
+        <li><a href="#contact">联系与预约</a></li>
+      </ul>
+    </nav>
+  </div>
+</header>
+
+<main id="top">
+
+  <section class="hero" aria-labelledby="hero-title">
+    <div class="wrap hero-grid">
+      <div>
+        <h1 id="hero-title">秘密研究所摩可可：从一颗可可豆开始的风味探索</h1>
+        <p class="lead">秘密研究所摩可可专注可可豆的产地追踪、发酵参数和烘焙曲线研究，用可验证的记录还原可可的真实风味。我们把实验室的严谨带进日常的一杯浓饮，也把可可文化讲给每一位愿意坐下来细品的人听。</p>
+        <div class="hero-tags">
+          <span class="tag">可可豆档案</span>
+          <span class="tag">发酵曲线</span>
+          <span class="tag">烘焙实验</span>
+          <span class="tag">手作体验</span>
+        </div>
+        <div class="btn-row">
+          <a class="btn btn-primary" href="#bean">查看可可豆档案</a>
+          <a class="btn btn-ghost" href="#contact">预约到访</a>
+        </div>
+      </div>
+      <figure class="hero-figure" style="margin:0">
+        <img src="https://images.unsplash.com/photo-1511381939415-e44015466834?auto=format&fit=crop&w=1000&q=70" alt="秘密研究所摩可可展示的深色可可豆与可可风味研究材料" loading="eager">
+      </figure>
+    </div>
+  </section>
+
+  <section id="about" class="wrap" aria-labelledby="about-title">
+    <div class="section-head">
+      <p class="eyebrow">About</p>
+      <h2 id="about-title">秘密研究所摩可可的缘起</h2>
+      <p>秘密研究所摩可可最初只是一间藏在旧仓库里的可可小灶台。几位研究食品风味的朋友发现，同一批可可豆在不同温度、湿度与时间条件下，会走向截然不同的香气路径。于是我们开始为每一批豆子建立档案，记录发酵天数、翻堆次数、日晒周期与烘焙曲线，并把这些数据公开给愿意阅读的人。</p>
+      <p>今天的秘密研究所摩可可依然保持着小批量实验的习惯。我们不追求统一的味道，而是把产地差异、处理差异与烘焙差异完整保留下来，让每一杯可可都有自己清晰的身份。</p>
+    </div>
+    <div class="notes">
+      <div>
+        <article class="note-item">
+          <span class="note-num" aria-hidden="true">01</span>
+          <div>
+            <h3>产地追踪</h3>
+            <p>与可可农园建立稳定联系，记录海拔、遮荫树结构与采收窗口，让风味来源可以被追溯。</p>
+          </div>
+        </article>
+        <article class="note-item">
+          <span class="note-num" aria-hidden="true">02</span>
+          <div>
+            <h3>发酵实验</h3>
+            <p>以批次为单位对比发酵箱温度与翻堆节奏，观察酸度、果香与坚果调的消长变化。</p>
+          </div>
+        </article>
+        <article class="note-item">
+          <span class="note-num" aria-hidden="true">03</span>
+          <div>
+            <h3>烘焙曲线</h3>
+            <p>用分段升温与延展时间寻找平衡点，既要保留果酸明亮度，也要让可可脂的圆润层次显现。</p>
+          </div>
+        </article>
+        <article class="note-item">
+          <span class="note-num" aria-hidden="true">04</span>
+          <div>
+            <h3>公开记录</h3>
+            <p>每批豆子的关键参数与杯测笔记都会留档，方便爱好者对照自己的感受进行复盘。</p>
+          </div>
+        </article>
+      </div>
+      <aside class="quote-card">
+        <blockquote>“可可的味道不该被掩盖。秘密研究所摩可可做的事情，是把它本来的样子呈现出来。”</blockquote>
+        <cite>—— 秘密研究所摩可可 · 风味记录小组</cite>
+        <div class="actions">
+          <button class="act-btn" id="likeBtn" type="button" aria-pressed="false">
+            <span aria-hidden="true">♥</span> 有用 <span id="likeCount">128</span>
+          </button>
+          <button class="act-btn" id="favBtn" type="button" aria-pressed="false">
+            <span aria-hidden="true">★</span> <span id="favText">收藏本页</span>
+          </button>
+          <button class="act-btn" id="copyBtn" type="button">
+            <span aria-hidden="true">⧉</span> 复制链接
+          </button>
+        </div>
+      </aside>
+    </div>
+    <div class="stats" aria-label="秘密研究所摩可可关键数据">
+      <div class="stat"><b>26</b><span>在档可可批次</span></div>
+      <div class="stat"><b>9</b><span>合作可可农园</span></div>
+      <div class="stat"><b>180</b><span>杯测风味的描述词</span></div>
+      <div class="stat"><b>4.8</b><span>体验活动平均评分</span></div>
+    </div>
+  </section>
+
+  <section id="bean" class="section-alt" aria-labelledby="bean-title">
+    <div class="wrap">
+      <div class="section-head">
+        <p class="eyebrow">Bean Archive</p>
+        <h2 id="bean-title">可可豆档案：可按类型筛选</h2>
+        <p>下面这些批次来自秘密研究所摩可可的常设档案库。你可以按处理方式筛选，也可以直接输入关键词查找，例如“日晒”“果香”“深焙”。筛选结果会即时更新。</p>
+      </div>
+
+      <div class="filter-bar">
+        <button class="filter-btn" data-filter="all" aria-pressed="true" type="button">全部档案</button>
+        <button class="filter-btn" data-filter="sun" aria-pressed="false" type="button">日晒处理</button>
+        <button class="filter-btn" data-filter="ferment" aria-pressed="false" type="button">发酵实验</button>
+        <button class="filter-btn" data-filter="roast" aria-pressed="false" type="button">烘焙研究</button>
+        <button class="filter-btn" data-filter="blind" aria-pressed="false" type="button">盲品记录</button>
+        <label class="search-box">
+          <input id="beanSearch" type="search" placeholder="搜索批次或风味" aria-label="搜索可可豆档案">
+          <button id="beanSearchBtn" type="button">筛选</button>
+        </label>
+      </div>
+
+      <div class="grid grid-3" id="beanGrid">
+        <article class="card" data-cat="sun" data-keywords="日晒 果香 酸质 明亮 批次">
+          <img src="https://images.unsplash.com/photo-1509042239860-f550ce710b93?auto=format&fit=crop&w=700&q=70" alt="日晒可可豆在阳光下铺晒的干燥场景" loading="lazy">
+          <div class="card-body">
+            <span class="chip">日晒处理</span>
+            <h3>批次 A-07 日晒</h3>
+            <p>热带果香明显，酸质明亮，中段带有一丝红李与柑橘皮的清爽感。</p>
+            <div class="card-meta"><span>杯测评分 88</span><span>·</span><span>发酵 6 天</span></div>
+          </div>
+        </article>
+        <article class="card" data-cat="ferment" data-keywords="发酵 实验 坚果 层次 平衡">
+          <img src="https://images.unsplash.com/photo-1606313564200-e75d5e30476c?auto=format&fit=crop&w=700&q=70" alt="发酵箱中正在实验的可可豆堆叠状态特写" loading="lazy">
+          <div class="card-body">
+            <span class="chip">发酵实验</span>
+            <h3>批次 B-12 低温发酵</h3>
+            <p>把发酵温度控制在较低区间，换来更干净的坚果与烤面包调，层次平衡。</p>
+            <div class="card-meta"><span>杯测评分 86</span><span>·</span><span>发酵 5 天</span></div>
+          </div>
+        </article>
+        <article class="card" data-cat="roast" data-keywords="烘焙 曲线 焦糖 深焙 醇厚">
+          <img src="https://images.unsplash.com/photo-1548907040-4baa42d10919?auto=format&fit=crop&w=700&q=70" alt="烘焙研究中的可可粉与深色可可制品陈列" loading="lazy">
+          <div class="card-body">
+            <span class="chip">烘焙研究</span>
+            <h3>批次 C-03 分段烘焙</h3>
+            <p>延长中段升温时间，焦糖感更足，尾韵厚实，适合制作浓饮与脱脂可可粉。</p>
+            <div class="card-meta"><span>杯测评分 87</span><span>·</span><span>三段升温</span></div>
+          </div>
+        </article>
+        <article class="card" data-cat="blind" data-keywords="盲品 记录 花香 复杂度 花果">
+          <img src="https://images.unsplash.com/photo-1511920170033-f8396924c348?auto=format&fit=crop&w=700&q=70" alt="盲品记录现场的可可杯测杯与记录本" loading="lazy">
+          <div class="card-body">
+            <span class="chip">盲品记录</span>
+            <h3>盲品桌 D-21 记录</h3>
+            <p>十二位参与者共同完成的花果调盲品，花香出现频率最高，复杂度评分领先。</p>
+            <div class="card-meta"><span>杯测评分 89</span><span>·</span><span>12 人参与</span></div>
+          </div>
+        </article>
+        <article class="card" data-cat="sun" data-keywords="日晒 红茶 蜜感 甜润 批次">
+          <img src="https://images.unsplash.com/photo-1481391319762-47dff72954d9?auto=format&fit=crop&w=700&q=70" alt="日晒处理的可可豆仁与柔和的甜润香气展示" loading="lazy">
+          <div class="card-body">
+            <span class="chip">日晒处理</span>
+            <h3>批次 A-15 慢日晒</h3>
+            <p>拉长日晒周期，红茶与蜂蜜调突出，入口甜润，收尾干净不腻。</p>
+            <div class="card-meta"><span>杯测评分 85</span><span>·</span><span>日晒 9 天</span></div>
+          </div>
+        </article>
+        <article class="card" data-cat="ferment" data-keywords="发酵 实验 香料 木质 复杂度">
+          <img src="https://images.unsplash.com/photo-1461023058943-07fcbe16d735?auto=format&fit=crop&w=700&q=70" alt="秘密研究所摩可可的发酵实验样本与香气记录卡片" loading="lazy">
+          <div class="card-body">
+            <span class="chip">发酵实验</span>
+            <h3>批次 B-09 延长翻堆</h3>
+            <p>增加翻堆频次后，香料与木质调更加立体，适合作为风味课程的对照样本。</p>
+            <div class="card-meta"><span>杯测评分 86</span><span>·</span><span>发酵 7 天</span></div>
+          </div>
+        </article>
+      </div>
+      <p class="empty-hint" id="emptyHint" hidden>没有找到匹配的档案，试试更换关键词或选择其他分类。</p>
+    </div>
+  </section>
+
+  <section id="flavor" class="wrap" aria-labelledby="flavor-title">
+    <div class="section-head">
+      <p class="eyebrow">Flavor Map</p>
+      <h2 id="flavor-title">风味地图：可可调性的四条路径</h2>
+      <p>秘密研究所摩可可在长期杯测中，把可可的风味归纳为四条常见路径。它们并非标签，而是帮助爱好者更快找到自己偏好的坐标。</p>
+    </div>
+    <div class="grid grid-4">
+      <article class="card">
+        <img src="https://images.unsplash.com/photo-1572490122747-3968b7a9a5f2?auto=format&fit=crop&w=600&q=70" alt="果香调可可饮品的明亮色泽与气泡细节" loading="lazy">
+        <div class="card-body">
+          <h3>果香调</h3>
+          <p>来自短时间发酵与较快干燥，酸质清晰，常带红果、柑橘与热带水果的气息。</p>
+        </div>
+      </article>
+      <article class="card">
+        <img src="https://images.unsplash.com/photo-1442550528053-c431ecb55509?auto=format&fit=crop&w=600&q=70" alt="坚果调可可制品与烘烤后的可可仁颗粒" loading="lazy">
+        <div class="card-body">
+          <h3>坚果调</h3>
+          <p>发酵稳定、烘焙均匀时最易出现，杏仁、榛子与烤面包香构成柔和的底色。</p>
+        </div>
+      </article>
+      <article class="card">
+        <img src="https://images.unsplash.com/photo-1499636136210-6f4ee915583e?auto=format&fit=crop&w=600&q=70" alt="花香调可可豆与花香描述记录并置的静物" loading="lazy">
+        <div class="card-body">
+          <h3>花香调</h3>
+          <p>多见于高海拔产区的精细批次，茉莉、干燥花瓣与蜜香交织，复杂度较高。</p>
+        </div>
+      </article>
+      <article class="card">
+        <img src="https://images.unsplash.com/photo-1470124182917-cc6e71b22ecc?auto=format&fit=crop&w=600&q=70" alt="香料与木质调可可原料的深色纹理特写" loading="lazy">
+        <div class="card-body">
+          <h3>香料木质调</h3>
+          <p>较长发酵与深焙共同作用，肉桂、丁香与雪松气息带来厚实的尾韵。</p>
+        </div>
+      </article>
+    </div>
+  </section>
+
+  <section id="craft" class="section-alt" aria-labelledby="craft-title">
+    <div class="wrap">
+      <div class="section-head">
+        <p class="eyebrow">Craft</p>
+        <h2 id="craft-title">手工与工艺：小批量的坚持</h2>
+        <p>秘密研究所摩可可的每一条工艺线都围绕“可复现”展开。我们相信，好风味不是偶然，而是一次次可记录、可对照的实验结果。</p>
+      </div>
+      <div class="grid grid-2">
+        <article class="card">
+          <img src="https://images.unsplash.com/photo-1606890737304-57a1ca8a5b62?auto=format&fit=crop&w=800&q=70" alt="秘密研究所摩可可在手工研磨可可豆的工作台场景" loading="lazy">
+          <div class="card-body">
+            <h3>手工研磨</h3>
+            <p>小批量石磨研磨让可可脂在低温下缓慢释放，保留更多细腻香气。每一批研磨时长都按杯测反馈微调，避免过度加热带来的焦苦。</p>
+          </div>
+        </article>
+        <article class="card">
+          <img src="https://images.unsplash.com/photo-1519984388953-d2406bc725e1?auto=format&fit=crop&w=800&q=70" alt="可可制品成型与静置定型的手工制作过程" loading="lazy">
+          <div class="card-body">
+            <h3>定型与熟成</h3>
+            <p>成型后的可可制品需要在恒温环境中静置，让风味趋于稳定。我们会在熟成第 7 天与第 14 天各做一次盲测，记录风味走向。</p>
+          </div>
+        </article>
+        <article class="card">
+          <img src="https://images.unsplash.com/photo-1541167760496-1628856ab772?auto=format&fit=crop&w=800&q=70" alt="风味课程中参与者对照记录卡品尝可可饮品的画面" loading="lazy">
+          <div class="card-body">
+            <h3>风味课程</h3>
+            <p>每月开放的味觉训练课，围绕酸度、苦度、甜感与尾韵四个维度做对照练习，帮助参与者建立自己的风味词汇表。</p>
+          </div>
+        </article>
+        <article class="card">
+          <img src="https://images.unsplash.com/photo-1495474472287-4d71bcdd2085?auto=format&fit=crop&w=800&q=70" alt="可可文化分享会中整齐摆放的杯测器具与记录本" loading="lazy">
+          <div class="card-body">
+            <h3>文化分享</h3>
+            <p>从可可的种植历史到当代手工运动，秘密研究所摩可可定期举行小型分享会，把实验室里的知识用更轻松的方式讲出来。</p>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section id="faq" class="wrap" aria-labelledby="faq-title">
+    <div class="section-head">
+      <p class="eyebrow">FAQ</p>
+      <h2 id="faq-title">常见问题</h2>
+      <p>关于可可豆、风味与到访体验的常见疑问，这里做了统一整理。点击问题即可展开答案。</p>
+    </div>
+    <div class="faq-list" id="faqList">
+      <div class="faq-item">
+        <button class="faq-q" type="button" aria-expanded="false">秘密研究所摩可可的可可豆来自哪里？<span class="sign" aria-hidden="true">+</span></button>
+        <div class="faq-a">目前合作的九处可可农园主要分布在低纬度高海拔区域。我们在采购前会索取采收时间、发酵方式与干燥周期的记录，并与杯测结果一同归档。</div>
+      </div>
+      <div class="faq-item">
+        <button class="faq-q" type="button" aria-expanded="false">为什么同一批可可豆的风味会不一样？<span class="sign" aria-hidden="true">+</span></button>
+        <div class="faq-a">可可豆是农产物，采收窗口、发酵环境和运输温湿度都会影响最终表现。秘密研究所摩可可会在每批建档时标明差异区间，方便对照。</div>
+      </div>
+      <div class="faq-item">
+        <button class="faq-q" type="button" aria-expanded="false">可以预约参观或参加风味课程吗？<span class="sign" aria-hidden="true">+</span></button>
+        <div class="faq-a">可以。我们每周开放两个时段的小规模到访，每场人数控制在八人以内。若想参加风味课程，可以在页面下方找到联系方式进行预约。</div>
+      </div>
+      <div class="faq-item">
+        <button class="faq-q" type="button" aria-expanded="false">新手如何挑选适合自己的可可批次？<span class="sign" aria-hidden="true">+</span></button>
+        <div class="faq-a">建议从坚果调的稳定批次入手，再逐步尝试果香与花香批次。也可以在保留本页收藏后，对照杯测评分与风味描述做横向比较。</div>
+      </div>
+      <div class="faq-item">
+        <button class="faq-q" type="button" aria-expanded="false">档案中的烘焙参数可以公开使用吗？<span class="sign" aria-hidden="true">+</span></button>
+        <div class="faq-a">可以，只要标注来源为秘密研究所摩可可。我们更希望这些记录被更多人验证与补充，而不是停在资料库里。</div>
+      </div>
+    </div>
+  </section>
+
+  <section id="contact" class="section-alt" aria-labelledby="contact-title">
+    <div class="wrap">
+      <div class="section-head">
+        <p class="eyebrow">Contact</p>
+        <h2 id="contact-title">联系与预约</h2>
+        <p>想聊聊可可豆，或者预约一场风味体验，欢迎通过以下方式找到秘密研究所摩可可。</p>
+      </div>
+      <div class="contact-grid">
+        <div class="contact-box">
+          <dl>
+            <dt>工作室</dt><dd>旧仓库改造的可可实验室，面向预约到访</dd>
+            <dt>开放时间</dt><dd>周三、周五、周六 10:00—18:00</dd>
+            <dt>预约方式</dt><dd>邮件注明人数与希望参与的课程</dd>
+            <dt>合作事务</dt><dd>农园联络、课程合作与资料授权</dd>
+          </dl>
+        </div>
+        <div class="contact-box">
+          <h3>留下你的联系意向</h3>
+          <p>填写后我们会把最新的开放时段与批次更新同步给你。</p>
+          <form id="contactForm" style="display:grid;gap:.7rem">
+            <label for="cname" style="font-size:.9rem;color:var(--ink-soft)">称呼</label>
+            <input id="cname" type="text" required placeholder="如何称呼你" style="padding:.6rem .8rem;border:1px solid var(--line);border-radius:10px;font:inherit">
+            <label for="cmail" style="font-size:.9rem;color:var(--ink-soft)">邮箱</label>
+            <input id="cmail" type="email" required placeholder="name@example.com" style="padding:.6rem .8rem;border:1px solid var(--line);border-radius:10px;font:inherit">
+            <button class="btn btn-primary" type="submit" style="justify-self:start;margin-top:.3rem">提交预约意向</button>
+          </form>
+        </div>
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<footer class="site-footer">
+  <div class="wrap">
+    <div class="footer-grid">
+      <div>
+        <h3>秘密研究所摩可可</h3>
+        <p style="font-size:.92rem">以可可豆为起点的风味研究小组，记录产地、发酵与烘焙的真实差异，也把可可文化分享给更多人。</p>
+      </div>
+      <div>
+        <h3>页面导航</h3>
+        <ul class="footer-links">
+          <li><a href="#about">品牌缘起</a></li>
+          <li><a href="#bean">可可豆档案</a></li>
+          <li><a href="#flavor">风味地图</a></li>
+          <li><a href="#craft">手工与工艺</a></li>
+        </ul>
+      </div>
+      <div>
+        <h3>关键词</h3>
+        <ul class="footer-links">
+          <li>秘密研究所摩可可</li>
+          <li>可可研究实验室</li>
+          <li>可可风味探索</li>
+          <li>可可豆发酵实验</li>
+        </ul>
+      </div>
+    </div>
+    <p class="copyright">© 2026 秘密研究所摩可可 · 可可风味记录与分享 · 页面内容为品牌展示用途</p>
+  </div>
+</footer>
+
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+<button class="to-top" id="toTop" type="button" aria-label="回到顶部">↑</button>
+
+<script type="application/ld+json">
+{
+  "@context":"https://schema.org",
+  "@type":"Organization",
+  "name":"秘密研究所摩可可",
+  "alternateName":"可可研究实验室",
+  "description":"秘密研究所摩可可专注可可豆产地追踪、发酵实验与烘焙研究，提供可可风味探索与手工体验。",
+  "url":"https://www.mokekeke.example/",
+  "foundingDate":"2019",
+  "areaServed":"CN",
+  "knowsAbout":["可可豆发酵","可可烘焙曲线","可可风味杯测","手工可可制作"]
+}
+</script>
+
+<script>
+(function(){
+  var navToggle = document.getElementById('navToggle');
+  var mainNav = document.getElementById('mainNav');
+  navToggle.addEventListener('click', function(){
+    var open = mainNav.classList.toggle('is-open');
+    navToggle.setAttribute('aria-expanded', open ? 'true' : 'false');
+  });
+  mainNav.addEventListener('click', function(e){
+    if(e.target.tagName === 'A' && window.innerWidth <= 768){
+      mainNav.classList.remove('is-open');
+      navToggle.setAttribute('aria-expanded','false');
+    }
+  });
+
+  /* highlight nav on scroll */
+  var navLinks = Array.prototype.slice.call(mainNav.querySelectorAll('a'));
+  var sections = navLinks.map(function(a){ return document.querySelector(a.getAttribute('href')); }).filter(Boolean);
+  if('IntersectionObserver' in window){
+    var io = new IntersectionObserver(function(entries){
+      entries.forEach(function(en){
+        if(en.isIntersecting){
+          navLinks.forEach(function(a){
+            a.classList.toggle('is-active', a.getAttribute('href') === '#' + en.target.id);
+          });
+        }
+      });
+    }, {rootMargin:'-55% 0px -40% 0px'});
+    sections.forEach(function(s){ io.observe(s); });
+  }
+
+  /* toast */
+  var toastEl = document.getElementById('toast');
+  var toastTimer = null;
+  function showToast(msg){
+    toastEl.textContent = msg;
+    toastEl.classList.add('is-show');
+    clearTimeout(toastTimer);
+    toastTimer = setTimeout(function(){ toastEl.classList.remove('is-show'); }, 2200);
+  }
+
+  /* like */
+  var likeBtn = document.getElementById('likeBtn');
+  var likeCount = document.getElementById('likeCount');
+  likeBtn.addEventListener('click', function(){
+    var on = likeBtn.classList.toggle('is-on');
+    likeBtn.setAttribute('aria-pressed', on ? 'true' : 'false');
+    var n = parseInt(likeCount.textContent, 10);
+    likeCount.textContent = on ? n + 1 : n - 1;
+    showToast(on ? '已标记为有用，感谢反馈' : '已取消标记');
+  });
+
+  /* favorite */
+  var favBtn = document.getElementById('favBtn');
+  var favText = document.getElementById('favText');
+  favBtn.addEventListener('click', function(){
+    var fav = favBtn.classList.toggle('is-fav');
+    favBtn.setAttribute('aria-pressed', fav ? 'true' : 'false');
+    favText.textContent = fav ? '已收藏' : '收藏本页';
+    showToast(fav ? '已收藏本页，稍后可回看档案' : '已取消收藏');
+  });
+
+  /* copy link */
+  document.getElementById('copyBtn').addEventListener('click', function(){
+    var url = window.location.href;
+    if(navigator.clipboard && navigator.clipboard.writeText){
+      navigator.clipboard.writeText(url).then(function(){ showToast('链接已复制到剪贴板'); }, fallback);
+    } else { fallback(); }
+    function fallback(){
+      var ta = document.createElement('textarea');
+      ta.value = url; ta.style.position = 'fixed'; ta.style.opacity = '0';
+      document.body.appendChild(ta); ta.select();
+      try{ document.execCommand('copy'); showToast('链接已复制到剪贴板'); }
+      catch(e){ showToast('复制失败，请手动复制地址栏链接'); }
+      document.body.removeChild(ta);
+    }
+  });
+
+  /* bean filter + search */
+  var grid = document.getElementById('beanGrid');
+  var cards = Array.prototype.slice.call(grid.querySelectorAll('.card'));
+  var filterBtns = Array.prototype.slice.call(document.querySelectorAll('.filter-btn'));
+  var searchInput = document.getElementById('beanSearch');
+  var searchBtn = document.getElementById('beanSearchBtn');
+  var emptyHint = document.getElementById('emptyHint');
+  var activeCat = 'all';
+
+  function applyFilter(){
+    var q = searchInput.value.trim().toLowerCase();
+    var shown = 0;
+    cards.forEach(function(card){
+      var catOk = activeCat === 'all' || card.dataset.cat === activeCat;
+      var text = (card.dataset.keywords + ' ' + card.textContent).toLowerCase();
+      var qOk = !q || text.indexOf(q) !== -1;
+      var show = catOk && qOk;
+      card.style.display = show ? '' : 'none';
+      if(show) shown++;
+    });
+    emptyHint.hidden = shown !== 0;
+  }
+
+  filterBtns.forEach(function(btn){
+    btn.addEventListener('click', function(){
+      filterBtns.forEach(function(b){ b.setAttribute('aria-pressed','false'); });
+      btn.setAttribute('aria-pressed','true');
+      activeCat = btn.dataset.filter;
+      applyFilter();
+    });
+  });
+  searchBtn.addEventListener('click', applyFilter);
+  searchInput.addEventListener('input', applyFilter);
+  searchInput.addEventListener('keydown', function(e){
+    if(e.key === 'Enter'){ e.preventDefault(); applyFilter(); }
+  });
+
+  /* faq accordion */
+  var faqItems = Array.prototype.slice.call(document.querySelectorAll('.faq-item'));
+  faqItems.forEach(function(item){
+    var q = item.querySelector('.faq-q');
+    q.addEventListener('click', function(){
+      var open = item.classList.toggle('is-open');
+      q.setAttribute('aria-expanded', open ? 'true' : 'false');
+    });
+  });
+
+  /* contact form */
+  document.getElementById('contactForm').addEventListener('submit', function(e){
+    e.preventDefault();
+    showToast('预约意向已记录，我们会尽快与你联系');
+    this.reset();
+  });
+
+  /* back to top */
+  var toTop = document.getElementById('toTop');
+  window.addEventListener('scroll', function(){
+    toTop.classList.toggle('is-show', window.scrollY > 420);
+  }, {passive:true});
+  toTop.addEventListener('click', function(){
+    window.scrollTo({top:0, behavior:'smooth'});
+  });
+})();
+</script>
+</body>
+</html>
