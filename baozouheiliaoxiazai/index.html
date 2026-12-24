@@ -1,0 +1,964 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>暴走黑料下载_暴走黑料下载安装与版本说明_暴走黑料资源站点</title>
+<meta name="description" content="暴走黑料下载站：提供暴走黑料下载安装、版本说明、更新日志与使用指南，支持多端适配与资源清单查看，内容持续整理。">
+<meta name="keywords" content="暴走黑料下载,暴走黑料下载安装,暴走黑料资源站点,暴走黑料下载版本说明">
+<meta name="theme-color" content="#1f2a44">
+<link rel="canonical" href="https://www.baozouheiliaodownload.example/">
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "WebSite",
+  "name": "暴走黑料下载",
+  "url": "https://www.baozouheiliaodownload.example/",
+  "description": "暴走黑料下载站，提供暴走黑料下载安装、版本说明、更新日志与使用指南，支持多端适配与资源清单查看。",
+  "inLanguage": "zh-CN",
+  "potentialAction": {
+    "@type": "SearchAction",
+    "target": "https://www.baozouheiliaodownload.example/?q={search_term_string}",
+    "query-input": "required name=search_term_string"
+  }
+}
+</script>
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "Organization",
+  "name": "暴走黑料下载",
+  "url": "https://www.baozouheiliaodownload.example/",
+  "description": "暴走黑料下载相关的版本说明、安装指引与资源清单整理站点。",
+  "foundingDate": "2023-05-18"
+}
+</script>
+<style>
+:root{
+  --brand:#1f2a44;
+  --brand-2:#2f4a7a;
+  --accent:#d9772f;
+  --accent-soft:#f6e3d1;
+  --ink:#18202f;
+  --ink-2:#3b4759;
+  --muted:#6b7789;
+  --line:#dfe4ec;
+  --bg:#f4f6fa;
+  --card:#ffffff;
+  --ok:#2a7a5f;
+  --radius:14px;
+  --shadow:0 6px 24px rgba(24,32,47,.08);
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{
+  margin:0;
+  font-family:"PingFang SC","Microsoft YaHei","Hiragino Sans GB",system-ui,-apple-system,"Segoe UI",sans-serif;
+  color:var(--ink);
+  background:var(--bg);
+  line-height:1.75;
+  font-size:1rem;
+  -webkit-font-smoothing:antialiased;
+}
+img{max-width:100%;height:auto;display:block}
+a{color:var(--brand-2);text-decoration:none}
+a:hover{text-decoration:underline}
+:focus-visible{outline:3px solid var(--accent);outline-offset:2px;border-radius:6px}
+.wrap{width:min(1180px,92%);margin-inline:auto}
+.skip{position:absolute;left:-9999px;top:0;background:var(--brand);color:#fff;padding:.6rem 1rem;z-index:99}
+.skip:focus{left:1rem;top:1rem}
+
+/* ============ header ============ */
+.site-header{
+  position:sticky;top:0;z-index:50;
+  background:rgba(244,246,250,.92);
+  backdrop-filter:blur(10px);
+  border-bottom:1px solid var(--line);
+}
+.header-inner{display:flex;align-items:center;justify-content:space-between;gap:1rem;padding:.7rem 0}
+.logo{display:flex;align-items:center;gap:.6rem;font-weight:800;font-size:1.15rem;color:var(--brand);letter-spacing:.5px}
+.logo-mark{
+  width:38px;height:38px;border-radius:11px;
+  background:linear-gradient(135deg,var(--brand-2),var(--accent));
+  color:#fff;display:grid;place-items:center;font-size:1rem;font-weight:800;
+  box-shadow:0 4px 12px rgba(47,74,122,.28);
+  flex:0 0 auto;
+}
+.logo small{display:block;font-size:.66rem;font-weight:500;color:var(--muted);letter-spacing:.08em}
+.nav-toggle{
+  display:none;background:#fff;border:1px solid var(--line);border-radius:10px;
+  padding:.5rem .7rem;font-size:1rem;color:var(--brand);cursor:pointer;
+}
+.nav-toggle:active{background:var(--accent-soft)}
+.nav{display:flex;align-items:center;gap:.35rem;flex-wrap:wrap}
+.nav a{
+  padding:.42rem .72rem;border-radius:9px;color:var(--ink-2);font-size:.94rem;font-weight:600;
+  transition:background .18s,color .18s;
+}
+.nav a:hover,.nav a:focus-visible{background:var(--accent-soft);color:#8a4a15;text-decoration:none}
+.header-cta{
+  background:var(--brand);color:#fff!important;padding:.5rem 1rem!important;border-radius:10px;
+  font-weight:700;font-size:.9rem;transition:transform .18s,background .18s;
+}
+.header-cta:hover{background:var(--brand-2);transform:translateY(-1px);text-decoration:none!important}
+
+/* ============ hero ============ */
+.hero{
+  position:relative;overflow:hidden;
+  background:
+    radial-gradient(circle at 82% 18%,rgba(217,119,47,.20),transparent 42%),
+    radial-gradient(circle at 12% 88%,rgba(47,74,122,.24),transparent 46%),
+    linear-gradient(155deg,#1f2a44 0%,#2f4a7a 62%,#38558a 100%);
+  color:#eef2f8;padding:clamp(2.6rem,6vw,4.6rem) 0 clamp(2.2rem,5vw,3.4rem);
+}
+.hero::after{
+  content:"";position:absolute;inset:auto -10% -40% -10%;height:60%;
+  background:radial-gradient(ellipse at center,rgba(217,119,47,.28),transparent 65%);
+  pointer-events:none;
+}
+.hero-inner{display:grid;grid-template-columns:1.15fr .85fr;gap:clamp(1.4rem,4vw,3rem);align-items:center;position:relative;z-index:1}
+.eyebrow{
+  display:inline-flex;align-items:center;gap:.5rem;
+  background:rgba(255,255,255,.12);border:1px solid rgba(255,255,255,.22);
+  padding:.3rem .8rem;border-radius:100px;font-size:.8rem;letter-spacing:.06em;font-weight:600;
+}
+.eyebrow i{width:7px;height:7px;border-radius:50%;background:var(--accent);display:inline-block}
+.hero h1{
+  font-size:clamp(1.9rem,4.4vw,3rem);line-height:1.28;margin:.9rem 0 .8rem;font-weight:800;letter-spacing:.5px;
+}
+.hero h1 em{font-style:normal;color:#ffc79a}
+.hero p.lead{font-size:clamp(.98rem,1.6vw,1.08rem);color:#cdd8e8;margin:0 0 1.5rem;max-width:44em}
+.hero-actions{display:flex;flex-wrap:wrap;gap:.7rem;margin-bottom:1.4rem}
+.btn{
+  display:inline-flex;align-items:center;gap:.45rem;
+  padding:.72rem 1.35rem;border-radius:11px;font-weight:700;font-size:.96rem;cursor:pointer;
+  border:1px solid transparent;font-family:inherit;
+  transition:transform .18s,box-shadow .18s,background .18s;
+}
+.btn:active{transform:translateY(1px)}
+.btn-primary{background:var(--accent);color:#1b1205;box-shadow:0 8px 20px rgba(217,119,47,.34)}
+.btn-primary:hover{background:#e88a41;transform:translateY(-2px);box-shadow:0 12px 24px rgba(217,119,47,.42)}
+.btn-ghost{background:rgba(255,255,255,.1);color:#fff;border-color:rgba(255,255,255,.34)}
+.btn-ghost:hover{background:rgba(255,255,255,.2);transform:translateY(-2px)}
+.hero-stats{display:flex;flex-wrap:wrap;gap:clamp(1rem,3vw,2.2rem);padding-top:1.1rem;border-top:1px solid rgba(255,255,255,.16)}
+.stat b{display:block;font-size:clamp(1.2rem,2.4vw,1.6rem);color:#fff;font-weight:800;letter-spacing:.5px}
+.stat span{font-size:.82rem;color:#b9c7db}
+
+.hero-card{
+  background:rgba(255,255,255,.96);color:var(--ink);border-radius:18px;padding:1.2rem 1.25rem;
+  box-shadow:0 22px 48px rgba(9,16,30,.36);border:1px solid rgba(255,255,255,.5);
+}
+.hero-card h2{font-size:1rem;margin:.1rem 0 .8rem;color:var(--brand);display:flex;align-items:center;gap:.5rem}
+.hero-card h2::before{content:"";width:4px;height:16px;border-radius:2px;background:var(--accent)}
+.release-list{list-style:none;margin:0;padding:0;display:grid;gap:.55rem}
+.release-list li{
+  display:flex;justify-content:space-between;gap:.6rem;align-items:center;
+  padding:.55rem .7rem;border-radius:10px;background:#f7f9fc;border:1px solid var(--line);font-size:.88rem;
+}
+.release-list li b{color:var(--brand)}
+.release-list li span{color:var(--muted);font-size:.8rem;white-space:nowrap}
+.hero-note{margin:.85rem 0 0;font-size:.78rem;color:var(--muted);line-height:1.6}
+
+/* ============ sections ============ */
+section{padding:clamp(2.4rem,5vw,4rem) 0}
+.sec-head{max-width:56rem;margin-bottom:1.8rem}
+.sec-head .kicker{font-size:.78rem;letter-spacing:.14em;font-weight:700;color:var(--accent);text-transform:uppercase}
+.sec-head h2{font-size:clamp(1.4rem,3vw,2rem);margin:.35rem 0 .6rem;color:var(--brand);font-weight:800;line-height:1.35}
+.sec-head p{margin:0;color:var(--ink-2);font-size:.98rem}
+.alt{background:#fff;border-block:1px solid var(--line)}
+
+/* ============ feature grid ============ */
+.grid{display:grid;gap:1.1rem}
+.grid-3{grid-template-columns:repeat(3,1fr)}
+.grid-2{grid-template-columns:repeat(2,1fr)}
+.card{
+  background:var(--card);border:1px solid var(--line);border-radius:var(--radius);
+  padding:1.25rem 1.3rem;transition:transform .2s,box-shadow .2s,border-color .2s;
+}
+.card:hover{transform:translateY(-4px);box-shadow:var(--shadow);border-color:#c9d4e6}
+.card h3{font-size:1.05rem;margin:.55rem 0 .5rem;color:var(--brand)}
+.card p{margin:0;font-size:.93rem;color:var(--ink-2)}
+.icon-badge{
+  width:44px;height:44px;border-radius:12px;display:grid;place-items:center;
+  background:linear-gradient(135deg,#e8eef8,#dfe9f7);color:var(--brand-2);font-size:1.1rem;font-weight:800;
+}
+.icon-badge.orange{background:linear-gradient(135deg,#fbe7d6,#f7dcc2);color:#a15218}
+
+/* ============ filter / search ============ */
+.toolbar{display:flex;flex-wrap:wrap;gap:.8rem;align-items:center;margin-bottom:1.3rem}
+.search-box{position:relative;flex:1 1 260px;min-width:220px}
+.search-box input{
+  width:100%;padding:.72rem .95rem .72rem 2.5rem;border-radius:11px;border:1px solid var(--line);
+  background:#fff;font-size:.95rem;font-family:inherit;color:var(--ink);
+  transition:border-color .18s,box-shadow .18s;
+}
+.search-box input:focus{outline:none;border-color:var(--brand-2);box-shadow:0 0 0 4px rgba(47,74,122,.14)}
+.search-box::before{content:"🔍";position:absolute;left:.8rem;top:50%;transform:translateY(-50%);font-size:.95rem;opacity:.6}
+.chips{display:flex;flex-wrap:wrap;gap:.45rem}
+.chip{
+  border:1px solid var(--line);background:#fff;color:var(--ink-2);border-radius:100px;
+  padding:.42rem .85rem;font-size:.85rem;font-weight:600;cursor:pointer;font-family:inherit;
+  transition:background .18s,color .18s,border-color .18s;
+}
+.chip:hover{border-color:var(--brand-2);color:var(--brand-2)}
+.chip.active{background:var(--brand);color:#fff;border-color:var(--brand)}
+.chip.active:hover{background:var(--brand-2);color:#fff}
+.result-tip{font-size:.85rem;color:var(--muted);margin:0 0 1rem}
+
+/* ============ resource list ============ */
+.res-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:1.1rem}
+.res-card{
+  background:#fff;border:1px solid var(--line);border-radius:var(--radius);overflow:hidden;
+  display:flex;flex-direction:column;transition:transform .2s,box-shadow .2s;
+}
+.res-card:hover{transform:translateY(-5px);box-shadow:var(--shadow)}
+.res-thumb{aspect-ratio:16/9;background:linear-gradient(135deg,#2f4a7a,#587aa8);position:relative;overflow:hidden}
+.res-thumb img{width:100%;height:100%;object-fit:cover;transition:transform .4s}
+.res-card:hover .res-thumb img{transform:scale(1.05)}
+.res-tag{
+  position:absolute;left:.7rem;top:.7rem;background:rgba(31,42,68,.86);color:#fff;
+  font-size:.74rem;padding:.2rem .62rem;border-radius:100px;font-weight:600;letter-spacing:.03em;
+}
+.res-body{padding:1.05rem 1.15rem 1.2rem;display:flex;flex-direction:column;flex:1;gap:.55rem}
+.res-body h3{margin:0;font-size:1.02rem;color:var(--brand);line-height:1.45}
+.res-body p{margin:0;font-size:.9rem;color:var(--ink-2)}
+.res-meta{font-size:.78rem;color:var(--muted);display:flex;gap:.8rem;flex-wrap:wrap}
+.res-actions{display:flex;gap:.5rem;margin-top:auto;padding-top:.55rem;border-top:1px solid var(--line);align-items:center;flex-wrap:wrap}
+.mini-btn{
+  border:1px solid var(--line);background:#f7f9fc;color:var(--ink-2);border-radius:9px;
+  font-size:.82rem;font-weight:600;padding:.4rem .7rem;cursor:pointer;font-family:inherit;
+  display:inline-flex;align-items:center;gap:.32rem;transition:background .18s,color .18s,border-color .18s;
+}
+.mini-btn:hover{background:var(--accent-soft);color:#8a4a15;border-color:#e9c8a9}
+.mini-btn.on{background:var(--accent);color:#1b1205;border-color:var(--accent)}
+.mini-btn.liked{background:#fde3e4;color:#a8242c;border-color:#f4bcc0}
+.empty{
+  grid-column:1/-1;text-align:center;padding:2.4rem 1rem;color:var(--muted);
+  border:1px dashed var(--line);border-radius:var(--radius);background:#fff;font-size:.95rem;
+}
+
+/* ============ steps ============ */
+.steps{display:grid;grid-template-columns:repeat(4,1fr);gap:1rem;counter-reset:step}
+.step{
+  background:#fff;border:1px solid var(--line);border-radius:var(--radius);padding:1.2rem 1.15rem;
+  position:relative;transition:transform .2s,box-shadow .2s;
+}
+.step:hover{transform:translateY(-4px);box-shadow:var(--shadow)}
+.step::before{
+  counter-increment:step;content:counter(step);
+  position:absolute;top:-14px;left:1.1rem;width:30px;height:30px;border-radius:9px;
+  background:var(--brand);color:#fff;display:grid;place-items:center;font-weight:800;font-size:.9rem;
+  box-shadow:0 4px 10px rgba(31,42,68,.3);
+}
+.step h3{margin:.7rem 0 .45rem;font-size:.98rem;color:var(--brand)}
+.step p{margin:0;font-size:.88rem;color:var(--ink-2)}
+
+/* ============ FAQ ============ */
+.faq{display:grid;gap:.7rem}
+.faq-item{background:#fff;border:1px solid var(--line);border-radius:12px;overflow:hidden}
+.faq-q{
+  width:100%;text-align:left;background:none;border:0;font-family:inherit;
+  padding:.95rem 1.1rem;font-size:.97rem;font-weight:700;color:var(--brand);cursor:pointer;
+  display:flex;justify-content:space-between;gap:1rem;align-items:center;
+}
+.faq-q:hover{background:#f7f9fc}
+.faq-q .plus{flex:0 0 auto;width:22px;height:22px;border-radius:7px;background:var(--accent-soft);color:#a15218;display:grid;place-items:center;font-size:.85rem;transition:transform .22s;font-weight:800}
+.faq-item.open .plus{transform:rotate(45deg)}
+.faq-a{max-height:0;overflow:hidden;transition:max-height .28s ease}
+.faq-a p{margin:0;padding:0 1.1rem 1rem;font-size:.9rem;color:var(--ink-2)}
+
+/* ============ about / split ============ */
+.split{display:grid;grid-template-columns:1.05fr .95fr;gap:clamp(1.4rem,4vw,3rem);align-items:center}
+.split-img{border-radius:18px;overflow:hidden;box-shadow:var(--shadow);border:1px solid var(--line);background:#fff}
+.split h2{font-size:clamp(1.3rem,2.8vw,1.85rem);color:var(--brand);margin:.3rem 0 .7rem;line-height:1.4}
+.split p{color:var(--ink-2);font-size:.96rem;margin:0 0 .9rem}
+.check-list{list-style:none;padding:0;margin:0;display:grid;gap:.5rem}
+.check-list li{position:relative;padding-left:1.7rem;font-size:.93rem;color:var(--ink-2)}
+.check-list li::before{
+  content:"✓";position:absolute;left:0;top:0;width:1.15rem;height:1.15rem;border-radius:50%;
+  background:var(--accent-soft);color:#a15218;font-size:.72rem;display:grid;place-items:center;font-weight:800;
+}
+
+/* ============ timeline ============ */
+.timeline{position:relative;padding-left:1.6rem;display:grid;gap:1.15rem}
+.timeline::before{content:"";position:absolute;left:.36rem;top:.4rem;bottom:.4rem;width:2px;background:linear-gradient(var(--brand-2),var(--accent))}
+.tl-item{position:relative}
+.tl-item::before{
+  content:"";position:absolute;left:-1.42rem;top:.5rem;width:11px;height:11px;border-radius:50%;
+  background:#fff;border:3px solid var(--brand-2);
+}
+.tl-item b{display:block;color:var(--brand);font-size:.95rem}
+.tl-item span{font-size:.78rem;color:var(--accent);font-weight:700;letter-spacing:.04em}
+.tl-item p{margin:.25rem 0 0;font-size:.9rem;color:var(--ink-2)}
+
+/* ============ info panel ============ */
+.info-grid{display:grid;grid-template-columns:repeat(2,1fr);gap:1rem}
+.info-box{
+  background:linear-gradient(135deg,#1f2a44,#31527f);color:#e8eef7;border-radius:var(--radius);
+  padding:1.3rem 1.35rem;
+}
+.info-box.soft{background:#fff;color:var(--ink);border:1px solid var(--line)}
+.info-box h3{margin:.1rem 0 .6rem;font-size:1.02rem;color:#fff}
+.info-box.soft h3{color:var(--brand)}
+.info-box p,.info-box li{font-size:.9rem;color:#cbd7e7;margin:0}
+.info-box.soft p,.info-box.soft li{color:var(--ink-2)}
+.info-box ul{margin:.4rem 0 0;padding-left:1.1rem;display:grid;gap:.3rem}
+
+/* ============ footer ============ */
+.site-footer{background:#141c2c;color:#aab7ca;padding:2.6rem 0 1.4rem;margin-top:0}
+.footer-grid{display:grid;grid-template-columns:1.4fr 1fr 1fr 1fr;gap:1.6rem}
+.site-footer h4{color:#fff;font-size:.95rem;margin:.2rem 0 .7rem}
+.site-footer p,.site-footer a{font-size:.86rem;color:#98a7bd;line-height:1.85}
+.site-footer a:hover{color:#ffc79a}
+.footer-links{list-style:none;padding:0;margin:0;display:grid;gap:.3rem}
+.footer-logo{display:flex;align-items:center;gap:.6rem;font-weight:800;color:#fff;font-size:1.05rem;margin-bottom:.6rem}
+.footer-bottom{
+  border-top:1px solid rgba(255,255,255,.1);margin-top:1.8rem;padding-top:1rem;
+  display:flex;justify-content:space-between;gap:.8rem;flex-wrap:wrap;font-size:.8rem;color:#8193ab;
+}
+
+/* ============ floating ============ */
+.to-top{
+  position:fixed;right:1.1rem;bottom:1.1rem;width:46px;height:46px;border-radius:13px;
+  background:var(--brand);color:#fff;border:0;cursor:pointer;font-size:1.1rem;font-weight:800;
+  display:grid;place-items:center;box-shadow:0 10px 24px rgba(31,42,68,.34);
+  opacity:0;visibility:hidden;transform:translateY(10px);transition:all .25s;z-index:60;
+}
+.to-top.show{opacity:1;visibility:visible;transform:translateY(0)}
+.to-top:hover{background:var(--brand-2)}
+.toast{
+  position:fixed;left:50%;bottom:2rem;transform:translate(-50%,20px);
+  background:#141c2c;color:#fff;padding:.72rem 1.25rem;border-radius:100px;font-size:.88rem;
+  box-shadow:0 12px 30px rgba(10,18,32,.36);opacity:0;pointer-events:none;transition:all .28s;z-index:80;
+}
+.toast.show{opacity:1;transform:translate(-50%,0)}
+
+/* ============ responsive ============ */
+@media (max-width:1024px){
+  .hero-inner{grid-template-columns:1fr;gap:1.8rem}
+  .res-grid{grid-template-columns:repeat(2,1fr)}
+  .steps{grid-template-columns:repeat(2,1fr);row-gap:1.8rem}
+  .grid-3{grid-template-columns:repeat(2,1fr)}
+  .footer-grid{grid-template-columns:1.2fr 1fr 1fr}
+}
+@media (max-width:768px){
+  .nav-toggle{display:inline-flex;align-items:center;gap:.4rem}
+  .nav{
+    position:absolute;left:0;right:0;top:100%;background:#fff;border-bottom:1px solid var(--line);
+    flex-direction:column;align-items:stretch;gap:.15rem;padding:.7rem 4%;display:none;
+    box-shadow:0 14px 30px rgba(20,28,44,.14);
+  }
+  .nav.open{display:flex}
+  .nav a{padding:.7rem .8rem;font-size:.96rem}
+  .header-cta{margin-top:.4rem;text-align:center}
+  .header-inner{position:relative}
+  .res-grid{grid-template-columns:1fr}
+  .grid-3,.grid-2,.info-grid,.split{grid-template-columns:1fr}
+  .steps{grid-template-columns:1fr}
+  .footer-grid{grid-template-columns:1fr 1fr}
+  .hero-stats{gap:1.2rem}
+  .stat b{font-size:1.25rem}
+}
+@media (max-width:480px){
+  body{font-size:.96rem}
+  .footer-grid{grid-template-columns:1fr}
+  .footer-bottom{flex-direction:column;gap:.3rem}
+  .hero-card{padding:1rem}
+  .btn{padding:.68rem 1.1rem;font-size:.92rem;flex:1 1 auto;justify-content:center}
+}
+@media (prefers-reduced-motion:reduce){
+  *{animation:none!important;transition:none!important;scroll-behavior:auto!important}
+}
+</style>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+<a class="skip" href="#main">跳到主要内容</a>
+
+<header class="site-header">
+  <div class="wrap header-inner">
+    <a class="logo" href="#top" aria-label="暴走黑料下载 首页">
+      <span class="logo-mark">暴</span>
+      <span>暴走黑料下载<small>VERSION · GUIDE · LIST</small></span>
+    </a>
+    <button class="nav-toggle" id="navToggle" aria-expanded="false" aria-controls="primaryNav">☰ 导航</button>
+    <nav class="nav" id="primaryNav" aria-label="主导航">
+      <a href="#features">版本特性</a>
+      <a href="#resources">资源清单</a>
+      <a href="#install">安装指引</a>
+      <a href="#faq">常见问题</a>
+      <a href="#news">更新日志</a>
+      <a class="header-cta" href="#resources">立即查看</a>
+    </nav>
+  </div>
+</header>
+
+<main id="main">
+  <div id="top"></div>
+
+  <!-- ============ HERO ============ -->
+  <section class="hero" aria-labelledby="heroTitle">
+    <div class="wrap hero-inner">
+      <div>
+        <span class="eyebrow"><i></i>更新至 2026 年 12 月 24 日</span>
+        <h1 id="heroTitle">暴走黑料下载，<em>把版本与安装这件事讲清楚</em></h1>
+        <p class="lead">
+          暴走黑料下载站专注整理该应用的版本说明、安装方式、更新日志与配套资源清单。
+          从包体核对、权限提示到多端适配，我们把每一项容易踩坑的细节提前列明，
+          让「暴走黑料下载安装」这件事不再依赖口口相传的经验。
+        </p>
+        <div class="hero-actions">
+          <a class="btn btn-primary" href="#resources">查看资源清单</a>
+          <a class="btn btn-ghost" href="#install">阅读安装指引</a>
+        </div>
+        <div class="hero-stats">
+          <div class="stat"><b>126</b><span>条已归档版本记录</span></div>
+          <div class="stat"><b>8 端</b><span>已覆盖设备适配说明</span></div>
+          <div class="stat"><b>4.6 分</b><span>用户使用体验反馈</span></div>
+        </div>
+      </div>
+
+      <aside class="hero-card" aria-label="最新版本速览">
+        <h2>最新版本速览</h2>
+        <ul class="release-list">
+          <li><b>Android 版 4.6.2</b><span>2026-12-20</span></li>
+          <li><b>iOS 版 4.6.1</b><span>2026-12-12</span></li>
+          <li><b>桌面版 4.5.9</b><span>2026-11-28</span></li>
+          <li><b>资源索引包</b><span>2026-12-23</span></li>
+        </ul>
+        <p class="hero-note">
+          以上版本号与发布节奏会随整理进度滚动更新，页面所列信息以核对后的清单为准，
+          请优先按设备类型选择对应条目。
+        </p>
+      </aside>
+    </div>
+  </section>
+
+  <!-- ============ FEATURES ============ -->
+  <section id="features" class="alt" aria-labelledby="featuresTitle">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="kicker">Features</span>
+        <h2 id="featuresTitle">为什么把暴走黑料下载做成一份说明书</h2>
+        <p>很多人第一次接触时，真正卡住的不是「去哪下」，而是「下哪一版、装完怎么用、出错怎么办」。我们把这些问题拆成四类信息，逐条写出来。</p>
+      </div>
+      <div class="grid grid-3">
+        <article class="card">
+          <span class="icon-badge">01</span>
+          <h3>版本信息可核对</h3>
+          <p>每条资源都标注版本号、发布日期与适用设备，配合校验思路说明，让暴走黑料下载的选择有据可依，而不是只看标题猜测。</p>
+        </article>
+        <article class="card">
+          <span class="icon-badge orange">02</span>
+          <h3>安装路径清晰</h3>
+          <p>区分移动端与桌面端的操作差异，标出常见的权限确认节点与后续设置项，减少「点了下一步就不知道怎么办」的尴尬。</p>
+        </article>
+        <article class="card">
+          <span class="icon-badge">03</span>
+          <h3>资源清单可筛选</h3>
+          <p>支持关键词搜索与标签过滤，按端类型快速定位条目。输入内容实时反馈，无结果时会给出明确提示，而不是留下空白页。</p>
+        </article>
+        <article class="card">
+          <span class="icon-badge orange">04</span>
+          <h3>更新日志连续</h3>
+          <p>用时间线记录每次调整，包括新增内容、修复项与已知问题，方便对比不同版本差异，判断是否需要更新到最新。</p>
+        </article>
+        <article class="card">
+          <span class="icon-badge">05</span>
+          <h3>使用建议贴合场景</h3>
+          <p>针对碎片时间浏览、长时间阅读、跨设备延续三类场景给出建议，说明哪些设置会影响体验，哪些保持默认即可。</p>
+        </article>
+        <article class="card">
+          <span class="icon-badge orange">06</span>
+          <h3>问题集中回答</h3>
+          <p>高频疑问统一收进问答区，支持展开折叠阅读，覆盖安装失败、加载缓慢、版本混淆等典型情况，减少重复咨询的成本。</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============ RESOURCES / FILTER ============ -->
+  <section id="resources" aria-labelledby="resourcesTitle">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="kicker">Resource List</span>
+        <h2 id="resourcesTitle">暴走黑料下载资源清单</h2>
+        <p>按设备端与用途分类整理，可用下方搜索框输入版本号、平台或关键词实时过滤，也可点击标签快速筛选。清单会随版本发布持续补充。</p>
+      </div>
+
+      <div class="toolbar">
+        <div class="search-box">
+          <input type="search" id="resSearch" placeholder="搜索版本号、平台或关键词，如 4.6 / Android / 索引" aria-label="搜索资源清单">
+        </div>
+        <div class="chips" id="resChips" role="group" aria-label="标签筛选">
+          <button class="chip active" data-tag="全部">全部</button>
+          <button class="chip" data-tag="Android">Android</button>
+          <button class="chip" data-tag="iOS">iOS</button>
+          <button class="chip" data-tag="桌面端">桌面端</button>
+          <button class="chip" data-tag="索引包">索引包</button>
+        </div>
+      </div>
+      <p class="result-tip" id="resTip" aria-live="polite">当前显示 6 条资源条目。</p>
+
+      <div class="res-grid" id="resGrid">
+        <article class="res-card" data-tag="Android" data-key="android 4.6.2 2026-12-20 稳定版 移动端">
+          <div class="res-thumb">
+            <img src="https://images.unsplash.com/photo-1512941937669-90a1b58e7e9c?auto=format&fit=crop&w=800&q=60" alt="暴走黑料下载 Android 版 4.6.2 稳定版资源卡片配图" loading="lazy" width="800" height="450">
+            <span class="res-tag">Android</span>
+          </div>
+          <div class="res-body">
+            <h3>Android 版 4.6.2 稳定版</h3>
+            <p>面向主流安卓机型的稳定分支，优化了列表加载与图片缓存策略，长时间翻页时内存占用更平稳。</p>
+            <div class="res-meta"><span>4.6.2</span><span>2026-12-20</span><span>约 38MB</span></div>
+            <div class="res-actions">
+              <button class="mini-btn like" data-liked="false" data-count="482"><span>👍</span><span class="n">482</span></button>
+              <button class="mini-btn save" data-saved="false"><span>☆</span><span>收藏</span></button>
+              <button class="mini-btn copy">复制链接</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="res-card" data-tag="iOS" data-key="ios 4.6.1 2026-12-12 移动端 稳定版">
+          <div class="res-thumb">
+            <img src="https://images.unsplash.com/photo-1511707171634-5f897ff02aa9?auto=format&fit=crop&w=800&q=60" alt="暴走黑料下载 iOS 版 4.6.1 版本说明配图" loading="lazy" width="800" height="450">
+            <span class="res-tag">iOS</span>
+          </div>
+          <div class="res-body">
+            <h3>iOS 版 4.6.1 版本说明</h3>
+            <p>针对小屏设备重排了详情页留白与字号层级，横屏切换时布局更自然，返回手势与滚动行为保持一致性。</p>
+            <div class="res-meta"><span>4.6.1</span><span>2026-12-12</span><span>约 62MB</span></div>
+            <div class="res-actions">
+              <button class="mini-btn like" data-liked="false" data-count="367"><span>👍</span><span class="n">367</span></button>
+              <button class="mini-btn save" data-saved="false"><span>☆</span><span>收藏</span></button>
+              <button class="mini-btn copy">复制链接</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="res-card" data-tag="桌面端" data-key="桌面端 windows macos 4.5.9 2026-11-28">
+          <div class="res-thumb">
+            <img src="https://images.unsplash.com/photo-1498050108023-c5249f4df085?auto=format&fit=crop&w=800&q=60" alt="暴走黑料下载桌面版 4.5.9 多窗口使用场景配图" loading="lazy" width="800" height="450">
+            <span class="res-tag">桌面端</span>
+          </div>
+          <div class="res-body">
+            <h3>桌面版 4.5.9 多窗口版</h3>
+            <p>适配常见宽屏比例，支持并排窗口查看清单与详情，键盘快捷键可切换上下条目，适合整理资料的场景。</p>
+            <div class="res-meta"><span>4.5.9</span><span>2026-11-28</span><span>约 96MB</span></div>
+            <div class="res-actions">
+              <button class="mini-btn like" data-liked="false" data-count="241"><span>👍</span><span class="n">241</span></button>
+              <button class="mini-btn save" data-saved="false"><span>☆</span><span>收藏</span></button>
+              <button class="mini-btn copy">复制链接</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="res-card" data-tag="索引包" data-key="索引包 2026-12-23 清单 目录 整理">
+          <div class="res-thumb">
+            <img src="https://images.unsplash.com/photo-1507842217343-583bb7270b66?auto=format&fit=crop&w=800&q=60" alt="暴走黑料下载资源索引包目录整理配图" loading="lazy" width="800" height="450">
+            <span class="res-tag">索引包</span>
+          </div>
+          <div class="res-body">
+            <h3>资源索引包 2026-12-23</h3>
+            <p>以目录结构方式汇总全部条目的编号、分类与更新日期，便于离线查阅与横向比对，配合清单页使用效果更好。</p>
+            <div class="res-meta"><span>索引</span><span>2026-12-23</span><span>约 1.4MB</span></div>
+            <div class="res-actions">
+              <button class="mini-btn like" data-liked="false" data-count="154"><span>👍</span><span class="n">154</span></button>
+              <button class="mini-btn save" data-saved="false"><span>☆</span><span>收藏</span></button>
+              <button class="mini-btn copy">复制链接</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="res-card" data-tag="Android" data-key="android 4.5.6 旧版 兼容 2026-10-09">
+          <div class="res-thumb">
+            <img src="https://images.unsplash.com/photo-1529429617124-95b109e86bb8?auto=format&fit=crop&w=800&q=60" alt="暴走黑料下载 Android 4.5.6 旧版本兼容说明配图" loading="lazy" width="800" height="450">
+            <span class="res-tag">Android</span>
+          </div>
+          <div class="res-body">
+            <h3>Android 版 4.5.6 兼容分支</h3>
+            <p>面向低版本系统保留的兼容条目，功能做了取舍但核心浏览链路完整，适合旧设备短期过渡使用。</p>
+            <div class="res-meta"><span>4.5.6</span><span>2026-10-09</span><span>约 31MB</span></div>
+            <div class="res-actions">
+              <button class="mini-btn like" data-liked="false" data-count="118"><span>👍</span><span class="n">118</span></button>
+              <button class="mini-btn save" data-saved="false"><span>☆</span><span>收藏</span></button>
+              <button class="mini-btn copy">复制链接</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="res-card" data-tag="桌面端" data-key="桌面端 插件 扩展 阅读模式 2026-12-05">
+          <div class="res-thumb">
+            <img src="https://images.unsplash.com/photo-1517180102446-f3ece451e9d8?auto=format&fit=crop&w=800&q=60" alt="暴走黑料下载桌面端阅读模式扩展说明配图" loading="lazy" width="800" height="450">
+            <span class="res-tag">桌面端</span>
+          </div>
+          <div class="res-body">
+            <h3>桌面端阅读模式扩展</h3>
+            <p>为桌面端补充的辅助条目，提供更宽松的行距与静音式提醒，适合连续阅读长清单时使用，可随时关闭。</p>
+            <div class="res-meta"><span>扩展</span><span>2026-12-05</span><span>约 6MB</span></div>
+            <div class="res-actions">
+              <button class="mini-btn like" data-liked="false" data-count="203"><span>👍</span><span class="n">203</span></button>
+              <button class="mini-btn save" data-saved="false"><span>☆</span><span>收藏</span></button>
+              <button class="mini-btn copy">复制链接</button>
+            </div>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============ INSTALL STEPS ============ -->
+  <section id="install" class="alt" aria-labelledby="installTitle">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="kicker">Install Guide</span>
+        <h2 id="installTitle">暴走黑料下载安装指引：四步走完</h2>
+        <p>把「暴走黑料下载安装」拆成四个可验证的步骤。每一步都标出了需要留意的地方，做完一步再进入下一步，比一次点到底更稳妥。</p>
+      </div>
+      <ol class="steps">
+        <li class="step">
+          <h3>确认设备与系统</h3>
+          <p>先看系统版本与可用空间，再对照清单里的平台标签。型号差异往往决定能否顺利运行，别跳开这一步。</p>
+        </li>
+        <li class="step">
+          <h3>核对条目信息</h3>
+          <p>查看版本号、发布日期与容量描述是否与记录一致，遇到名称相近的条目时对照关键词区分，避免拿错分支。</p>
+        </li>
+        <li class="step">
+          <h3>完成安装与授权</h3>
+          <p>按引导确认必要权限，遇到提示先读完再决定。移动端注意关闭不必要的后台限制，桌面端留意安装目录。</p>
+        </li>
+        <li class="step">
+          <h3>验证与个性化设置</h3>
+          <p>首次进入后核对基础功能是否正常，再调整字号、缓存与提醒。设置改动建议逐项记录，出问题时便于回退。</p>
+        </li>
+      </ol>
+    </div>
+  </section>
+
+  <!-- ============ ABOUT SPLIT ============ -->
+  <section aria-labelledby="sceneTitle">
+    <div class="wrap split">
+      <div>
+        <span class="kicker">Scenes</span>
+        <h2 id="sceneTitle">三种使用场景，对应三种设置思路</h2>
+        <p>同一份暴走黑料下载内容，通勤路上和整块时间里需要的是完全不同的体验。我们按使用场景给出设置建议，而不是给一套通用参数了事。</p>
+        <ul class="check-list">
+          <li><strong>碎片时间浏览</strong>：把缓存与预加载调低，减少等待时的焦虑感；列表字号略放大，扫读更轻松。</li>
+          <li><strong>长时间连续阅读</strong>：开启宽松行距与深色偏好，降低视觉疲劳；关闭频繁提醒，专注内容本身。</li>
+          <li><strong>跨设备延续</strong>：保持收藏与标记同步，清单条目编号固定，换端后仍能快速找回上一次读到的位置。</li>
+        </ul>
+      </div>
+      <div class="split-img">
+        <img src="https://images.unsplash.com/photo-1522542550221-31fd19575a2d?auto=format&fit=crop&w=900&q=60" alt="用户在移动设备上查阅暴走黑料下载版本清单的场景" loading="lazy" width="900" height="600">
+      </div>
+    </div>
+  </section>
+
+  <!-- ============ NEWS / TIMELINE ============ -->
+  <section id="news" class="alt" aria-labelledby="newsTitle">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="kicker">Changelog</span>
+        <h2 id="newsTitle">更新日志与整理动态</h2>
+        <p>记录近期围绕暴走黑料下载的条目调整与说明补充，方便回看每一次变化的具体内容与影响范围。</p>
+      </div>
+      <div class="split">
+        <div class="timeline">
+          <div class="tl-item">
+            <span>2026-12-20</span>
+            <b>Android 4.6.2 稳定版条目上架</b>
+            <p>同步补充了列表加载优化说明，并修正了上一版中关于缓存上限的描述，容量字段同步更新。</p>
+          </div>
+          <div class="tl-item">
+            <span>2026-12-12</span>
+            <b>iOS 4.6.1 布局调整说明</b>
+            <p>重排小屏详情页的留白与字号层级，横屏适配说明一并写进条目，减少用户反复确认的次数。</p>
+          </div>
+          <div class="tl-item">
+            <span>2026-12-05</span>
+            <b>桌面端阅读模式扩展新增</b>
+            <p>新增一条辅助资源条目，说明宽松行距与静音提醒的作用范围，明确其为可选、可关闭。</p>
+          </div>
+          <div class="tl-item">
+            <span>2026-11-28</span>
+            <b>桌面版 4.5.9 多窗口支持</b>
+            <p>补充并排窗口与快捷键切换的说明，同时把宽屏比例对应的显示效果写成对照列表。</p>
+          </div>
+        </div>
+        <div class="info-grid">
+          <div class="info-box">
+            <h3>整理规则</h3>
+            <p>条目按「版本号 + 日期 + 容量」三要素登记，信息冲突时以最近一次核对结果为准。</p>
+          </div>
+          <div class="info-box soft">
+            <h3>读者反馈</h3>
+            <p>如发现条目描述与实际情况不符，可通过页脚联系方式反馈，我们会重新核对并标注修正日期。</p>
+          </div>
+          <div class="info-box soft">
+            <h3>更新节奏</h3>
+            <p>稳定版发布后 48 小时内补齐说明，扩展与索引类条目按周整理，节假日顺延。</p>
+          </div>
+          <div class="info-box">
+            <h3>使用提醒</h3>
+            <p>请以设备类型选择对应条目，跨端切换时优先确认收藏与标记是否已同步。</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============ FAQ ============ -->
+  <section id="faq" aria-labelledby="faqTitle">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="kicker">FAQ</span>
+        <h2 id="faqTitle">关于暴走黑料下载的常见问题</h2>
+        <p>点击问题即可展开或收起答案，一次只看一条，页面上不会堆满长文本。</p>
+      </div>
+      <div class="faq" id="faqList">
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">暴走黑料下载该选哪个版本？<span class="plus">+</span></button>
+          <div class="faq-a"><p>先看设备类型，再对照清单中的平台标签。Android 与 iOS 的条目各自独立，桌面端另有兼容分支。名称相近时重点核对版本号与发布日期，不要只看排序位置。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">安装过程中提示权限不足怎么办？<span class="plus">+</span></button>
+          <div class="faq-a"><p>先确认系统版本是否满足条目说明中的最低要求，再检查存储空间是否充足。移动端部分系统会对安装来源做额外限制，需按系统提示逐项确认；桌面端则留意安装目录的写入权限。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">旧版还有必要保留吗？<span class="plus">+</span></button>
+          <div class="faq-a"><p>低版本系统的设备可以暂时使用兼容分支完成核心浏览，但功能会有取舍。若设备支持新版本，建议更新到稳定分支，可获得更完整的说明与修复项。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">清单里的资源会过期吗？<span class="plus">+</span></button>
+          <div class="faq-a"><p>每个条目都带有发布日期与核对记录，较旧的条目会标注兼容范围。页面会持续补充新版本并保留历史记录，便于对比不同阶段的差异。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">收藏和点赞会保存吗？<span class="plus">+</span></button>
+          <div class="faq-a"><p>当前页面的收藏与点赞为即时状态反馈，用于标记你关注的条目。关闭页面后状态会重置，如需长期记录建议同时使用复制链接保留条目位置。</p></div>
+        </div>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer class="site-footer">
+  <div class="wrap">
+    <div class="footer-grid">
+      <div>
+        <div class="footer-logo"><span class="logo-mark">暴</span>暴走黑料下载</div>
+        <p>整理暴走黑料下载相关的版本说明、安装指引与资源清单，信息按核对结果登记，持续补充更新。</p>
+      </div>
+      <div>
+        <h4>页面导航</h4>
+        <ul class="footer-links">
+          <li><a href="#features">版本特性</a></li>
+          <li><a href="#resources">资源清单</a></li>
+          <li><a href="#install">安装指引</a></li>
+          <li><a href="#faq">常见问题</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>热门条目</h4>
+        <ul class="footer-links">
+          <li><a href="#resources">Android 4.6.2 稳定版</a></li>
+          <li><a href="#resources">iOS 4.6.1 说明</a></li>
+          <li><a href="#resources">桌面版 4.5.9</a></li>
+          <li><a href="#resources">资源索引包</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>说明</h4>
+        <ul class="footer-links">
+          <li><a href="#news">更新日志</a></li>
+          <li><a href="#faq">使用答疑</a></li>
+          <li><a href="#top">回到顶部</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <span>© 2026 暴走黑料下载 · 版本说明与资源清单整理页</span>
+      <span>页面信息最后核对于 2026 年 12 月 24 日</span>
+    </div>
+  </div>
+</footer>
+
+<button class="to-top" id="toTop" aria-label="回到顶部">↑</button>
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+<script>
+(function(){
+  "use strict";
+
+  /* ---------- 移动端导航折叠 ---------- */
+  var navToggle = document.getElementById('navToggle');
+  var primaryNav = document.getElementById('primaryNav');
+  navToggle.addEventListener('click', function(){
+    var open = primaryNav.classList.toggle('open');
+    navToggle.setAttribute('aria-expanded', open ? 'true' : 'false');
+    navToggle.textContent = open ? '✕ 关闭' : '☰ 导航';
+  });
+  primaryNav.addEventListener('click', function(e){
+    if(e.target.tagName === 'A' && window.innerWidth <= 768){
+      primaryNav.classList.remove('open');
+      navToggle.setAttribute('aria-expanded','false');
+      navToggle.textContent = '☰ 导航';
+    }
+  });
+
+  /* ---------- Toast ---------- */
+  var toast = document.getElementById('toast');
+  var toastTimer = null;
+  function showToast(msg){
+    toast.textContent = msg;
+    toast.classList.add('show');
+    clearTimeout(toastTimer);
+    toastTimer = setTimeout(function(){ toast.classList.remove('show'); }, 2200);
+  }
+
+  /* ---------- 搜索 + 标签筛选 ---------- */
+  var searchInput = document.getElementById('resSearch');
+  var chips = Array.prototype.slice.call(document.querySelectorAll('#resChips .chip'));
+  var cards = Array.prototype.slice.call(document.querySelectorAll('#resGrid .res-card'));
+  var resTip = document.getElementById('resTip');
+  var resGrid = document.getElementById('resGrid');
+  var activeTag = '全部';
+  var emptyEl = document.createElement('div');
+  emptyEl.className = 'empty';
+  emptyEl.textContent = '没有匹配的条目，试试更换关键词，或点击「全部」查看完整清单。';
+  emptyEl.style.display = 'none';
+  resGrid.appendChild(emptyEl);
+
+  function applyFilter(){
+    var kw = (searchInput.value || '').trim().toLowerCase();
+    var visible = 0;
+    cards.forEach(function(card){
+      var tagMatch = (activeTag === '全部') || (card.dataset.tag === activeTag);
+      var key = (card.dataset.key || '') + ' ' + (card.textContent || '');
+      var kwMatch = (!kw) || key.toLowerCase().indexOf(kw) !== -1;
+      var ok = tagMatch && kwMatch;
+      card.style.display = ok ? '' : 'none';
+      if(ok) visible++;
+    });
+    emptyEl.style.display = visible === 0 ? 'block' : 'none';
+    var parts = [];
+    if(activeTag !== '全部') parts.push('标签「' + activeTag + '」');
+    if(kw) parts.push('关键词「' + searchInput.value.trim() + '」');
+    resTip.textContent = '当前显示 ' + visible + ' 条资源条目' + (parts.length ? '（' + parts.join(' + ') + '）' : '') + '。';
+  }
+
+  searchInput.addEventListener('input', applyFilter);
+
+  chips.forEach(function(chip){
+    chip.addEventListener('click', function(){
+      chips.forEach(function(c){ c.classList.remove('active'); });
+      chip.classList.add('active');
+      activeTag = chip.dataset.tag;
+      applyFilter();
+    });
+  });
+
+  /* ---------- 点赞 / 收藏 / 复制 ---------- */
+  var resGridEl = document.getElementById('resGrid');
+  resGridEl.addEventListener('click', function(e){
+    var btn = e.target.closest('.mini-btn');
+    if(!btn) return;
+
+    if(btn.classList.contains('like')){
+      var liked = btn.dataset.liked === 'true';
+      var n = parseInt(btn.dataset.count, 10);
+      if(liked){
+        n -= 1;
+        btn.dataset.liked = 'false';
+        btn.classList.remove('liked');
+      }else{
+        n += 1;
+        btn.dataset.liked = 'true';
+        btn.classList.add('liked');
+      }
+      btn.dataset.count = String(n);
+      btn.querySelector('.n').textContent = String(n);
+      showToast(liked ? '已取消点赞' : '已点赞，感谢反馈');
+    }
+
+    if(btn.classList.contains('save')){
+      var saved = btn.dataset.saved === 'true';
+      var label = btn.querySelector('span:last-child');
+      if(saved){
+        btn.dataset.saved = 'false';
+        btn.classList.remove('on');
+        label.textContent = '收藏';
+        showToast('已取消收藏');
+      }else{
+        btn.dataset.saved = 'true';
+        btn.classList.add('on');
+        label.textContent = '已收藏';
+        showToast('已加入收藏列表');
+      }
+    }
+
+    if(btn.classList.contains('copy')){
+      var card = btn.closest('.res-card');
+      var h3 = card ? card.querySelector('h3') : null;
+      var title = h3 ? h3.textContent.trim() : '暴走黑料下载';
+      var link = location.origin + location.pathname + '#resources';
+      var text = title + ' — ' + link;
+      if(navigator.clipboard && navigator.clipboard.writeText){
+        navigator.clipboard.writeText(text).then(function(){
+          showToast('条目链接已复制');
+        }).catch(function(){
+          showToast('复制失败，请手动选择链接');
+        });
+      }else{
+        var ta = document.createElement('textarea');
+        ta.value = text;
+        ta.style.position = 'fixed';
+        ta.style.opacity = '0';
+        document.body.appendChild(ta);
+        ta.select();
+        try{ document.execCommand('copy'); showToast('条目链接已复制'); }
+        catch(err){ showToast('复制失败，请手动选择链接'); }
+        document.body.removeChild(ta);
+      }
+    }
+  });
+
+  /* ---------- FAQ 展开折叠 ---------- */
+  var faqList = document.getElementById('faqList');
+  faqList.addEventListener('click', function(e){
+    var q = e.target.closest('.faq-q');
+    if(!q) return;
+    var item = q.parentElement;
+    var panel = item.querySelector('.faq-a');
+    var isOpen = item.classList.contains('open');
+
+    Array.prototype.forEach.call(faqList.querySelectorAll('.faq-item'), function(it){
+      it.classList.remove('open');
+      it.querySelector('.faq-q').setAttribute('aria-expanded','false');
+      it.querySelector('.faq-a').style.maxHeight = '';
+    });
+
+    if(!isOpen){
+      item.classList.add('open');
+      q.setAttribute('aria-expanded','true');
+      panel.style.maxHeight = panel.scrollHeight + 'px';
+    }
+  });
+
+  /* ---------- 回到顶部 ---------- */
+  var toTop = document.getElementById('toTop');
+  var onScroll = function(){
+    if(window.scrollY > 420){ toTop.classList.add('show'); }
+    else { toTop.classList.remove('show'); }
+  };
+  window.addEventListener('scroll', onScroll, {passive:true});
+  onScroll();
+  toTop.addEventListener('click', function(){
+    window.scrollTo({top:0, behavior:'smooth'});
+  });
+
+  /* ---------- 初始过滤提示 ---------- */
+  applyFilter();
+})();
+</script>
+</body>
+</html>
